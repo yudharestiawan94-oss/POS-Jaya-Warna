@@ -22,51 +22,50 @@
 
     <style>
         /* =====================================================================
-           DESIGN SYSTEM — DUAL THEME: SOFT NEUMORPHIC (LIGHT) & AETHEREAL GLOW (DARK)
+           DESIGN SYSTEM — ENTERPRISE INDUSTRIAL RETAIL (OBSIDIAN & ARCHITECTURAL)
            ===================================================================== */
         :root {
             --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
             --font-mono: 'JetBrains Mono', 'Courier New', monospace;
             --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
-            /* DARK MODE — PROJECT AETHEREAL (Deep Teal Slate, Brass/Copper & Cyan Glow) */
-            --bg-body: #091519;
-            --bg-surface: #0e1e24;
-            --bg-surface-elevated: #13272f;
-            --bg-surface-subtle: #0a181d;
-            --bg-input: #081317;
-            --bg-input-focus: #0f2229;
-            --bg-hover: rgba(45, 212, 191, 0.09);
-            --bg-table-even: rgba(45, 212, 191, 0.025);
+            /* Obsidian Slate Dark Mode (Default) */
+            --bg-body: #090d16;
+            --bg-surface: #111827;
+            --bg-surface-elevated: #172033;
+            --bg-surface-subtle: #0d1320;
+            --bg-input: #0b101b;
+            --bg-input-focus: #131c2e;
+            --bg-hover: rgba(56, 189, 248, 0.08);
+            --bg-table-even: rgba(255, 255, 255, 0.018);
 
-            --text-primary: #e6f4f1;
-            --text-secondary: #2dd4bf;
-            --text-muted: #84a5ac;
+            --text-primary: #f1f5f9;
+            --text-secondary: #38bdf8;
+            --text-muted: #94a3b8;
             --text-inverse: #ffffff;
 
-            --accent-primary: #0d9488;
-            --accent-primary-hover: #0f766e;
-            --accent-gradient: linear-gradient(135deg, #0d9488 0%, #0284c7 100%);
-            --accent-edit-gradient: linear-gradient(135deg, #c27849 0%, #9a3412 100%);
+            --accent-primary: #0284c7;
+            --accent-primary-hover: #0369a1;
+            --accent-gradient: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
+            --accent-edit-gradient: linear-gradient(135deg, #d97706 0%, #ea580c 100%);
 
-            --success: #2dd4bf;
-            --success-bg: rgba(45, 212, 191, 0.14);
-            --warning: #e09f67;
-            --warning-bg: rgba(224, 159, 103, 0.16);
-            --danger: #f87171;
-            --danger-bg: rgba(248, 113, 113, 0.16);
-            --purple: #38bdf8;
-            --purple-bg: rgba(56, 189, 248, 0.15);
+            --success: #10b981;
+            --success-bg: rgba(16, 185, 129, 0.14);
+            --warning: #f59e0b;
+            --warning-bg: rgba(245, 158, 11, 0.15);
+            --danger: #ef4444;
+            --danger-bg: rgba(239, 68, 68, 0.15);
+            --purple: #8b5cf6;
+            --purple-bg: rgba(139, 92, 246, 0.15);
 
-            --border-subtle: rgba(45, 212, 191, 0.22);
-            --border-strong: rgba(212, 163, 115, 0.35);
-            --border-focus: #2dd4bf;
+            --border-subtle: rgba(148, 163, 184, 0.14);
+            --border-strong: rgba(148, 163, 184, 0.25);
+            --border-focus: #38bdf8;
 
-            --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(45, 212, 191, 0.12);
-            --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.55), 0 0 16px rgba(45, 212, 191, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.06);
-            --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.75), 0 0 24px rgba(45, 212, 191, 0.14);
-            --shadow-inset: inset 0 2px 6px rgba(0, 0, 0, 0.65), inset 0 -1px 0 rgba(45, 212, 191, 0.15);
-            --ring-focus: 0 0 0 3px rgba(45, 212, 191, 0.25), 0 0 14px rgba(45, 212, 191, 0.2);
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+            --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.42);
+            --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.65);
+            --ring-focus: 0 0 0 3px rgba(56, 189, 248, 0.22);
 
             --radius-sm: 8px;
             --radius-md: 12px;
@@ -76,44 +75,42 @@
         }
 
         [data-theme="light"] {
-            /* LIGHT MODE — SOFT UI NEUMORPHIC (Clean Cool Porcelain & Cobalt Blue Glow) */
-            --bg-body: #e6ebf2;
-            --bg-surface: #edf1f7;
-            --bg-surface-elevated: #f3f6fb;
-            --bg-surface-subtle: #e2e8f0;
-            --bg-input: #e5ebf3;
-            --bg-input-focus: #eef3fa;
-            --bg-hover: rgba(37, 99, 235, 0.06);
-            --bg-table-even: rgba(255, 255, 255, 0.45);
+            --bg-body: #f1f5f9;
+            --bg-surface: #ffffff;
+            --bg-surface-elevated: #f8fafc;
+            --bg-surface-subtle: #f1f5f9;
+            --bg-input: #f8fafc;
+            --bg-input-focus: #ffffff;
+            --bg-hover: rgba(2, 132, 199, 0.06);
+            --bg-table-even: #f8fafc;
 
-            --text-primary: #1e293b;
-            --text-secondary: #2563eb;
+            --text-primary: #0f172a;
+            --text-secondary: #0284c7;
             --text-muted: #64748b;
             --text-inverse: #ffffff;
 
-            --accent-primary: #2563eb;
-            --accent-primary-hover: #1d4ed8;
-            --accent-gradient: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
-            --accent-edit-gradient: linear-gradient(135deg, #d97706 0%, #ea580c 100%);
+            --accent-primary: #0284c7;
+            --accent-primary-hover: #0369a1;
+            --accent-gradient: linear-gradient(135deg, #0284c7 0%, #1d4ed8 100%);
+            --accent-edit-gradient: linear-gradient(135deg, #d97706 0%, #c2410c 100%);
 
             --success: #059669;
-            --success-bg: rgba(5, 150, 105, 0.12);
+            --success-bg: rgba(5, 150, 105, 0.11);
             --warning: #d97706;
-            --warning-bg: rgba(217, 119, 6, 0.13);
+            --warning-bg: rgba(217, 119, 6, 0.12);
             --danger: #dc2626;
-            --danger-bg: rgba(220, 38, 38, 0.12);
-            --purple: #4f46e5;
-            --purple-bg: rgba(79, 70, 229, 0.12);
+            --danger-bg: rgba(220, 38, 38, 0.11);
+            --purple: #7c3aed;
+            --purple-bg: rgba(124, 58, 237, 0.11);
 
-            --border-subtle: rgba(255, 255, 255, 0.75);
-            --border-strong: rgba(148, 163, 184, 0.35);
-            --border-focus: #3b82f6;
+            --border-subtle: #e2e8f0;
+            --border-strong: #cbd5e1;
+            --border-focus: #0284c7;
 
-            --shadow-sm: 4px 4px 10px rgba(163, 177, 198, 0.55), -4px -4px 10px rgba(255, 255, 255, 0.85);
-            --shadow-md: 7px 7px 16px rgba(163, 177, 198, 0.6), -7px -7px 16px rgba(255, 255, 255, 0.9);
-            --shadow-lg: 12px 12px 26px rgba(163, 177, 198, 0.7), -12px -12px 26px rgba(255, 255, 255, 0.95);
-            --shadow-inset: inset 3px 3px 7px rgba(163, 177, 198, 0.55), inset -3px -3px 7px rgba(255, 255, 255, 0.85);
-            --ring-focus: 0 0 0 3px rgba(59, 130, 246, 0.25), 0 0 14px rgba(59, 130, 246, 0.22);
+            --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+            --shadow-md: 0 4px 16px rgba(15, 23, 42, 0.07);
+            --shadow-lg: 0 20px 44px rgba(15, 23, 42, 0.16);
+            --ring-focus: 0 0 0 3px rgba(2, 132, 199, 0.16);
         }
 
         /* ===== RESET & BASE ===== */
@@ -971,47 +968,8 @@
             .filter-group select { width: 100%; }
             #infoFilter { margin-left: 0; text-align: center; }
         }
-            
-        /* ===== DUAL-THEME COMPONENT POLISH (NEUMORPHIC & AETHEREAL) ===== */
-        input, select, textarea {
-            box-shadow: var(--shadow-inset);
-        }
-        .dash-item, .container, .chart-section, .header, .tab-nav, .login-card, .modal-content {
-            box-shadow: var(--shadow-md);
-        }
-        .catalog-card, .cart-item, .laporan-item, .btn-icon, .qty-btn, .chip-cash {
-            box-shadow: var(--shadow-sm);
-        }
-        .tab-btn.active, .sub-tab-btn.active, .btn-save {
-            box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
-        }
-        [data-theme="dark"] .tab-btn.active,
-        [data-theme="dark"] .sub-tab-btn.active,
-        [data-theme="dark"] .btn-save {
-            border: 1px solid rgba(45, 212, 191, 0.55);
-            box-shadow: 0 0 16px rgba(45, 212, 191, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.2);
-        }
-        [data-theme="dark"] .btn-batal,
-        [data-theme="dark"] .btn-restore-ganti {
-            background: rgba(194, 120, 73, 0.2);
-            border: 1px solid rgba(224, 159, 103, 0.45);
-            color: #f3d5b5;
-        }
-        [data-theme="dark"] body {
-            background-image:
-                radial-gradient(circle at 15% 10%, rgba(45, 212, 191, 0.07) 0%, transparent 40%),
-                radial-gradient(circle at 85% 85%, rgba(212, 163, 115, 0.06) 0%, transparent 45%);
-        }
-        [data-theme="light"] .mode-toggle,
-        [data-theme="light"] .sub-tab-bar,
-        [data-theme="light"] .filter-group {
-            box-shadow: var(--shadow-inset);
-        }
-        [data-theme="light"] .mode-btn.active {
-            box-shadow: var(--shadow-sm);
-            color: var(--accent-primary);
-        }
-
+            /* Tema terang bersih, aksen biru */
+        [data-theme="light"] { --bg-body: #F5F7FB; --accent-primary: #1D4ED8; --accent-primary-hover: #1E40AF; --accent-gradient: linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%); --border-focus: #1D4ED8; }
     </style>
 </head>
 <body>
@@ -1028,12 +986,6 @@
     <!-- ===== LAYAR LOGIN BERBASIS ROLE ===== -->
     <div id="loginOverlay">
         <div class="login-card">
-            <div style="display:flex; justify-content:flex-end; margin-bottom:6px;">
-                <div class="mode-toggle" title="Ganti Mode Terang / Gelap">
-                    <button type="button" class="mode-btn" data-mode="dark" onclick="setMode('dark')">🌙 Gelap</button>
-                    <button type="button" class="mode-btn active" data-mode="light" onclick="setMode('light')">☀️ Terang</button>
-                </div>
-            </div>
             <div class="login-header">
                 <div class="login-badge-logo" id="loginLogo">🎨</div>
                 <h2 id="loginShopTitle">YUDA e-POS</h2>
