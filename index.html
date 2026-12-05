@@ -18,54 +18,55 @@
     <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
         /* =====================================================================
-           DESIGN SYSTEM — ENTERPRISE INDUSTRIAL RETAIL (OBSIDIAN & ARCHITECTURAL)
+           DESIGN SYSTEM — DUAL THEME: SOFT NEUMORPHIC (LIGHT) & AETHEREAL GLOW (DARK)
            ===================================================================== */
         :root {
             --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
             --font-mono: 'JetBrains Mono', 'Courier New', monospace;
             --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
-            /* Obsidian Slate Dark Mode (Default) */
-            --bg-body: #090d16;
-            --bg-surface: #111827;
-            --bg-surface-elevated: #172033;
-            --bg-surface-subtle: #0d1320;
-            --bg-input: #0b101b;
-            --bg-input-focus: #131c2e;
-            --bg-hover: rgba(56, 189, 248, 0.08);
-            --bg-table-even: rgba(255, 255, 255, 0.018);
+            /* DARK MODE — PROJECT AETHEREAL (Deep Teal Slate, Brass/Copper & Cyan Glow) */
+            --bg-body: #091519;
+            --bg-surface: #0e1e24;
+            --bg-surface-elevated: #13272f;
+            --bg-surface-subtle: #0a181d;
+            --bg-input: #081317;
+            --bg-input-focus: #0f2229;
+            --bg-hover: rgba(45, 212, 191, 0.09);
+            --bg-table-even: rgba(45, 212, 191, 0.025);
 
-            --text-primary: #f1f5f9;
-            --text-secondary: #38bdf8;
-            --text-muted: #94a3b8;
+            --text-primary: #e6f4f1;
+            --text-secondary: #2dd4bf;
+            --text-muted: #84a5ac;
             --text-inverse: #ffffff;
 
-            --accent-primary: #0284c7;
-            --accent-primary-hover: #0369a1;
-            --accent-gradient: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
-            --accent-edit-gradient: linear-gradient(135deg, #d97706 0%, #ea580c 100%);
+            --accent-primary: #0d9488;
+            --accent-primary-hover: #0f766e;
+            --accent-gradient: linear-gradient(135deg, #0d9488 0%, #0284c7 100%);
+            --accent-edit-gradient: linear-gradient(135deg, #c27849 0%, #9a3412 100%);
 
-            --success: #10b981;
-            --success-bg: rgba(16, 185, 129, 0.14);
-            --warning: #f59e0b;
-            --warning-bg: rgba(245, 158, 11, 0.15);
-            --danger: #ef4444;
-            --danger-bg: rgba(239, 68, 68, 0.15);
-            --purple: #8b5cf6;
-            --purple-bg: rgba(139, 92, 246, 0.15);
+            --success: #2dd4bf;
+            --success-bg: rgba(45, 212, 191, 0.14);
+            --warning: #e09f67;
+            --warning-bg: rgba(224, 159, 103, 0.16);
+            --danger: #f87171;
+            --danger-bg: rgba(248, 113, 113, 0.16);
+            --purple: #38bdf8;
+            --purple-bg: rgba(56, 189, 248, 0.15);
 
-            --border-subtle: rgba(148, 163, 184, 0.14);
-            --border-strong: rgba(148, 163, 184, 0.25);
-            --border-focus: #38bdf8;
+            --border-subtle: rgba(45, 212, 191, 0.22);
+            --border-strong: rgba(212, 163, 115, 0.35);
+            --border-focus: #2dd4bf;
 
-            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
-            --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.42);
-            --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.65);
-            --ring-focus: 0 0 0 3px rgba(56, 189, 248, 0.22);
+            --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(45, 212, 191, 0.12);
+            --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.55), 0 0 16px rgba(45, 212, 191, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+            --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.75), 0 0 24px rgba(45, 212, 191, 0.14);
+            --shadow-inset: inset 0 2px 6px rgba(0, 0, 0, 0.65), inset 0 -1px 0 rgba(45, 212, 191, 0.15);
+            --ring-focus: 0 0 0 3px rgba(45, 212, 191, 0.25), 0 0 14px rgba(45, 212, 191, 0.2);
 
             --radius-sm: 8px;
             --radius-md: 12px;
@@ -75,42 +76,44 @@
         }
 
         [data-theme="light"] {
-            --bg-body: #f1f5f9;
-            --bg-surface: #ffffff;
-            --bg-surface-elevated: #f8fafc;
-            --bg-surface-subtle: #f1f5f9;
-            --bg-input: #f8fafc;
-            --bg-input-focus: #ffffff;
-            --bg-hover: rgba(2, 132, 199, 0.06);
-            --bg-table-even: #f8fafc;
+            /* LIGHT MODE — SOFT UI NEUMORPHIC (Clean Cool Porcelain & Cobalt Blue Glow) */
+            --bg-body: #e6ebf2;
+            --bg-surface: #edf1f7;
+            --bg-surface-elevated: #f3f6fb;
+            --bg-surface-subtle: #e2e8f0;
+            --bg-input: #e5ebf3;
+            --bg-input-focus: #eef3fa;
+            --bg-hover: rgba(37, 99, 235, 0.06);
+            --bg-table-even: rgba(255, 255, 255, 0.45);
 
-            --text-primary: #0f172a;
-            --text-secondary: #0284c7;
+            --text-primary: #1e293b;
+            --text-secondary: #2563eb;
             --text-muted: #64748b;
             --text-inverse: #ffffff;
 
-            --accent-primary: #0284c7;
-            --accent-primary-hover: #0369a1;
-            --accent-gradient: linear-gradient(135deg, #0284c7 0%, #1d4ed8 100%);
-            --accent-edit-gradient: linear-gradient(135deg, #d97706 0%, #c2410c 100%);
+            --accent-primary: #2563eb;
+            --accent-primary-hover: #1d4ed8;
+            --accent-gradient: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
+            --accent-edit-gradient: linear-gradient(135deg, #d97706 0%, #ea580c 100%);
 
             --success: #059669;
-            --success-bg: rgba(5, 150, 105, 0.11);
+            --success-bg: rgba(5, 150, 105, 0.12);
             --warning: #d97706;
-            --warning-bg: rgba(217, 119, 6, 0.12);
+            --warning-bg: rgba(217, 119, 6, 0.13);
             --danger: #dc2626;
-            --danger-bg: rgba(220, 38, 38, 0.11);
-            --purple: #7c3aed;
-            --purple-bg: rgba(124, 58, 237, 0.11);
+            --danger-bg: rgba(220, 38, 38, 0.12);
+            --purple: #4f46e5;
+            --purple-bg: rgba(79, 70, 229, 0.12);
 
-            --border-subtle: #e2e8f0;
-            --border-strong: #cbd5e1;
-            --border-focus: #0284c7;
+            --border-subtle: rgba(255, 255, 255, 0.75);
+            --border-strong: rgba(148, 163, 184, 0.35);
+            --border-focus: #3b82f6;
 
-            --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
-            --shadow-md: 0 4px 16px rgba(15, 23, 42, 0.07);
-            --shadow-lg: 0 20px 44px rgba(15, 23, 42, 0.16);
-            --ring-focus: 0 0 0 3px rgba(2, 132, 199, 0.16);
+            --shadow-sm: 4px 4px 10px rgba(163, 177, 198, 0.55), -4px -4px 10px rgba(255, 255, 255, 0.85);
+            --shadow-md: 7px 7px 16px rgba(163, 177, 198, 0.6), -7px -7px 16px rgba(255, 255, 255, 0.9);
+            --shadow-lg: 12px 12px 26px rgba(163, 177, 198, 0.7), -12px -12px 26px rgba(255, 255, 255, 0.95);
+            --shadow-inset: inset 3px 3px 7px rgba(163, 177, 198, 0.55), inset -3px -3px 7px rgba(255, 255, 255, 0.85);
+            --ring-focus: 0 0 0 3px rgba(59, 130, 246, 0.25), 0 0 14px rgba(59, 130, 246, 0.22);
         }
 
         /* ===== RESET & BASE ===== */
@@ -875,29 +878,71 @@
         .btn-cetak-pdf-bulan { background: #dc2626; }
         .btn-cetak-excel-bulan { background: #16a34a; }
 
-        /* ===== DIGITAL RECEIPT MODAL ===== */
+        /* ===== DIGITAL RECEIPT & 5-PART REVIEW MODAL ===== */
         .receipt-box {
             background: #ffffff;
             color: #111827;
-            font-family: 'JetBrains Mono', monospace;
+            font-family: 'JetBrains Mono', 'Courier New', monospace;
             padding: 18px 16px;
             border-radius: 10px;
-            font-size: 12px;
-            line-height: 1.5;
+            font-size: 13px;
+            line-height: 1.45;
             border: 1px dashed #9ca3af;
         }
         .receipt-header { text-align: center; border-bottom: 1px dashed #9ca3af; padding-bottom: 10px; margin-bottom: 10px; }
-        .receipt-header h3 { font-size: 16px; font-weight: 700; letter-spacing: 0.8px; color: #000; }
-        .receipt-header p { font-size: 10.5px; color: #4b5563; }
-        .receipt-meta { font-size: 11px; margin-bottom: 8px; border-bottom: 1px dashed #9ca3af; padding-bottom: 8px; }
-        .receipt-items { margin-bottom: 8px; border-bottom: 1px dashed #9ca3af; padding-bottom: 8px; }
+        .receipt-header h3 { font-size: 18px; font-weight: 900; letter-spacing: 0.6px; color: #000; }
+        .receipt-header p { font-size: 13px; font-weight: 900; color: #111827; }
+        .receipt-meta { font-size: 12.5px; font-weight: 900; margin-bottom: 8px; border-bottom: 1px dashed #9ca3af; padding-bottom: 8px; color: #000; }
+        .receipt-items { margin-bottom: 8px; border-bottom: 1px dashed #9ca3af; padding-bottom: 8px; color: #000; }
         .receipt-item-row { margin-bottom: 6px; }
-        .receipt-item-name { font-weight: 700; color: #111; }
-        .receipt-item-calc { display: flex; justify-content: space-between; font-size: 11px; color: #374151; }
-        .receipt-totals { font-size: 12px; }
+        .receipt-item-name { font-weight: 900; color: #000; }
+        .receipt-item-calc { display: flex; justify-content: space-between; font-size: 12.5px; font-weight: 900; color: #111827; }
+        .receipt-totals { font-size: 13px; font-weight: 900; color: #000; }
         .receipt-totals div { display: flex; justify-content: space-between; margin-bottom: 3px; }
-        .receipt-totals .grand { font-weight: 700; font-size: 14px; color: #000; border-top: 1px solid #d1d5db; padding-top: 5px; margin-top: 5px; }
-        .receipt-footer { text-align: center; font-size: 10px; color: #4b5563; margin-top: 12px; padding-top: 8px; border-top: 1px dashed #9ca3af; }
+        .receipt-totals .grand { font-weight: 900; font-size: 15px; color: #000; border-top: 1px solid #d1d5db; padding-top: 5px; margin-top: 5px; }
+        .receipt-footer { text-align: center; font-size: 13.5px; font-weight: 900; color: #000; margin-top: 12px; padding-top: 8px; border-top: 1px dashed #9ca3af; }
+
+        /* Panel Kustomisasi 5 Bagian di Modal Nota */
+        .nota-review-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            align-items: start;
+        }
+        .nota-custom-panel {
+            background: var(--bg-surface-elevated);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 12px;
+        }
+        .nota-part-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-sm);
+            padding: 8px 10px;
+            margin-bottom: 8px;
+        }
+        .nota-part-card:last-child { margin-bottom: 0; }
+        .nota-part-title {
+            font-size: 11.5px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+        }
+        .nota-part-controls {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+        }
+        .nota-part-controls label {
+            font-size: 9.5px;
+            margin-bottom: 2px;
+        }
+        .nota-part-controls select {
+            padding: 5px 8px;
+            font-size: 11.5px;
+            border-radius: 7px;
+        }
 
         /* ===== MODALS, TOAST & FULLSCREEN ===== */
         .modal-overlay {
@@ -911,6 +956,9 @@
             border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); padding: 24px;
             max-width: 450px; width: 100%; max-height: 92vh; overflow-y: auto;
             box-shadow: var(--shadow-lg); position: relative;
+        }
+        .modal-content.modal-nota-wide {
+            max-width: 860px;
         }
         .modal-close-top {
             position: absolute; top: 16px; right: 18px; background: none; border: none;
@@ -942,19 +990,38 @@
             box-shadow: var(--shadow-md); display: flex; align-items: center; justify-content: center;
         }
 
+        /* ===== PENGATURAN CETAK THERMAL 58MM (LEBAR 576PX / 58MM) ===== */
         @media print {
+            @page { size: 58mm auto; margin: 0; }
+            html, body {
+                width: 58mm !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                background: #fff !important;
+            }
             body * { visibility: hidden; }
             #printArea, #printArea * { visibility: visible; }
             #printArea {
-                position: fixed; left: 0; top: 0; width: 80mm; padding: 4mm;
-                background: #fff !important; color: #000 !important;
-                box-shadow: none !important; border: none !important;
+                position: fixed;
+                left: 0;
+                top: 0;
+                width: 58mm;
+                max-width: 58mm;
+                padding: 2mm;
+                margin: 0;
+                background: #fff !important;
+                color: #000 !important;
+                box-shadow: none !important;
+                border: none !important;
             }
         }
 
         @media (max-width: 900px) {
             .pos-layout { grid-template-columns: 1fr; }
             .pos-sticky-cart { position: static; }
+        }
+        @media (max-width: 768px) {
+            .nota-review-layout { grid-template-columns: 1fr; }
         }
         @media (max-width: 640px) {
             body { padding: 10px 10px 80px; }
@@ -968,8 +1035,47 @@
             .filter-group select { width: 100%; }
             #infoFilter { margin-left: 0; text-align: center; }
         }
-            /* Tema terang bersih, aksen biru */
-        [data-theme="light"] { --bg-body: #F5F7FB; --accent-primary: #1D4ED8; --accent-primary-hover: #1E40AF; --accent-gradient: linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%); --border-focus: #1D4ED8; }
+            
+        /* ===== DUAL-THEME COMPONENT POLISH (NEUMORPHIC & AETHEREAL) ===== */
+        input, select, textarea {
+            box-shadow: var(--shadow-inset);
+        }
+        .dash-item, .container, .chart-section, .header, .tab-nav, .login-card, .modal-content {
+            box-shadow: var(--shadow-md);
+        }
+        .catalog-card, .cart-item, .laporan-item, .btn-icon, .qty-btn, .chip-cash {
+            box-shadow: var(--shadow-sm);
+        }
+        .tab-btn.active, .sub-tab-btn.active, .btn-save {
+            box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+        }
+        [data-theme="dark"] .tab-btn.active,
+        [data-theme="dark"] .sub-tab-btn.active,
+        [data-theme="dark"] .btn-save {
+            border: 1px solid rgba(45, 212, 191, 0.55);
+            box-shadow: 0 0 16px rgba(45, 212, 191, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+        }
+        [data-theme="dark"] .btn-batal,
+        [data-theme="dark"] .btn-restore-ganti {
+            background: rgba(194, 120, 73, 0.2);
+            border: 1px solid rgba(224, 159, 103, 0.45);
+            color: #f3d5b5;
+        }
+        [data-theme="dark"] body {
+            background-image:
+                radial-gradient(circle at 15% 10%, rgba(45, 212, 191, 0.07) 0%, transparent 40%),
+                radial-gradient(circle at 85% 85%, rgba(212, 163, 115, 0.06) 0%, transparent 45%);
+        }
+        [data-theme="light"] .mode-toggle,
+        [data-theme="light"] .sub-tab-bar,
+        [data-theme="light"] .filter-group {
+            box-shadow: var(--shadow-inset);
+        }
+        [data-theme="light"] .mode-btn.active {
+            box-shadow: var(--shadow-sm);
+            color: var(--accent-primary);
+        }
+
     </style>
 </head>
 <body>
@@ -986,6 +1092,12 @@
     <!-- ===== LAYAR LOGIN BERBASIS ROLE ===== -->
     <div id="loginOverlay">
         <div class="login-card">
+            <div style="display:flex; justify-content:flex-end; margin-bottom:6px;">
+                <div class="mode-toggle" title="Ganti Mode Terang / Gelap">
+                    <button type="button" class="mode-btn" data-mode="dark" onclick="setMode('dark')">🌙 Gelap</button>
+                    <button type="button" class="mode-btn active" data-mode="light" onclick="setMode('light')">☀️ Terang</button>
+                </div>
+            </div>
             <div class="login-header">
                 <div class="login-badge-logo" id="loginLogo">🎨</div>
                 <h2 id="loginShopTitle">YUDA e-POS</h2>
@@ -1288,7 +1400,7 @@
                 </div>
 
                 <div class="btn-group">
-                    <button class="btn btn-save" id="btnProsesTrx" onclick="prosesTransaksi()">✅ Bayar &amp; Cetak Nota</button>
+                    <button class="btn btn-save" id="btnProsesTrx" onclick="prosesTransaksi()">✅ Bayar &amp; Review Nota</button>
                     <button class="btn" style="background:linear-gradient(135deg,#f59e0b,#d97706);" onclick="simpanPending()">⏳ Simpan Pending</button>
                     <button class="btn" id="btnPendingList" style="background:linear-gradient(135deg,#6366f1,#4f46e5);" onclick="bukaPendingModal()">📂 Daftar Pending (0)</button>
                     <button class="btn" style="background:linear-gradient(135deg,#0d9488,#0f766e);" onclick="bukaRiwayatModal()">🔎 Cari Riwayat</button>
@@ -1814,7 +1926,7 @@
     </div>
 
     <!-- ============================================================ -->
-    <!-- ===== MODAL NOTA DIGITAL & KIRIM WHATSAPP ===== -->
+    <!-- ===== MODAL NOTA DIGITAL, REVIEW 5 BAGIAN & KIRIM WHATSAPP ===== -->
     <!-- ============================================================ -->
     <div class="modal-overlay" id="modalPending" onclick="if(event.target===this) closePendingModal()">
         <div class="modal-content">
@@ -1834,30 +1946,153 @@
     </div>
 
     <div class="modal-overlay" id="modalNota" onclick="if(event.target===this) closeNotaModal()">
-        <div class="modal-content">
+        <div class="modal-content modal-nota-wide">
             <button class="modal-close-top" onclick="closeNotaModal()">✕</button>
-            <h2 style="font-family:var(--font-display); font-size:18px; margin-bottom:12px;">🧾 Nota Digital Transaksi</h2>
+            <h2 style="font-family:var(--font-display); font-size:18px; margin-bottom:4px;">🧾 Review &amp; Kustomisasi Nota (58mm)</h2>
+            <p style="font-size:12px; color:var(--text-muted); margin-bottom:14px;">Atur ukuran font (42, 38, 36 px) dan ketebalan (900, 700) untuk 5 bagian nota sebelum cetak / kirim WA</p>
 
-            <div id="printArea" class="receipt-box">
-                <div class="receipt-header">
-                    <img id="notaLogo" alt="Logo" style="display:none; max-width:120px; max-height:70px; margin:0 auto 6px;">
-                    <h3 id="notaNamaToko">YUDA e-POS</h3>
-                    <p id="notaSubToko">Smart Cashier • Stok Cat • Colourant</p>
-                    <p id="notaAlamatToko" style="font-size:11px;"></p>
+            <div class="nota-review-layout">
+                <!-- KIRI: Kustomisasi 5 Bagian Nota -->
+                <div class="nota-custom-panel">
+                    <!-- Bagian 1 -->
+                    <div class="nota-part-card">
+                        <div class="nota-part-title">1. Judul Utama (YUDA e-POS)</div>
+                        <div class="nota-part-controls">
+                            <div>
+                                <label>Ukuran (px)</label>
+                                <select id="notaSize1" onchange="onNotaStyleChange()">
+                                    <option value="42" selected>42 px</option>
+                                    <option value="38">38 px</option>
+                                    <option value="36">36 px</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label>Ketebalan</label>
+                                <select id="notaWeight1" onchange="onNotaStyleChange()">
+                                    <option value="900" selected>900 (Heavy)</option>
+                                    <option value="700">700 (Bold)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bagian 2 -->
+                    <div class="nota-part-card">
+                        <div class="nota-part-title">2. Smart Cashier, No. Nota &amp; Info Pelanggan</div>
+                        <div class="nota-part-controls">
+                            <div>
+                                <label>Ukuran (px)</label>
+                                <select id="notaSize2" onchange="onNotaStyleChange()">
+                                    <option value="42">42 px</option>
+                                    <option value="38">38 px</option>
+                                    <option value="36" selected>36 px</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label>Ketebalan</label>
+                                <select id="notaWeight2" onchange="onNotaStyleChange()">
+                                    <option value="900" selected>900 (Heavy)</option>
+                                    <option value="700">700 (Bold)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bagian 3 -->
+                    <div class="nota-part-card">
+                        <div class="nota-part-title">3. Daftar Belanja (Produk, Kaleng &amp; Harga)</div>
+                        <div class="nota-part-controls">
+                            <div>
+                                <label>Ukuran (px)</label>
+                                <select id="notaSize3" onchange="onNotaStyleChange()">
+                                    <option value="42">42 px</option>
+                                    <option value="38" selected>38 px</option>
+                                    <option value="36">36 px</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label>Ketebalan</label>
+                                <select id="notaWeight3" onchange="onNotaStyleChange()">
+                                    <option value="900" selected>900 (Heavy)</option>
+                                    <option value="700">700 (Bold)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bagian 4 -->
+                    <div class="nota-part-card">
+                        <div class="nota-part-title">4. Total &amp; Grand Total</div>
+                        <div class="nota-part-controls">
+                            <div>
+                                <label>Ukuran (px)</label>
+                                <select id="notaSize4" onchange="onNotaStyleChange()">
+                                    <option value="42">42 px</option>
+                                    <option value="38" selected>38 px</option>
+                                    <option value="36">36 px</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label>Ketebalan</label>
+                                <select id="notaWeight4" onchange="onNotaStyleChange()">
+                                    <option value="900" selected>900 (Heavy)</option>
+                                    <option value="700">700 (Bold)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bagian 5 -->
+                    <div class="nota-part-card">
+                        <div class="nota-part-title">5. Penutup (Terima Kasih)</div>
+                        <div class="nota-part-controls">
+                            <div>
+                                <label>Ukuran (px)</label>
+                                <select id="notaSize5" onchange="onNotaStyleChange()">
+                                    <option value="42">42 px</option>
+                                    <option value="38" selected>38 px</option>
+                                    <option value="36">36 px</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label>Ketebalan</label>
+                                <select id="notaWeight5" onchange="onNotaStyleChange()">
+                                    <option value="900" selected>900 (Heavy)</option>
+                                    <option value="700">700 (Bold)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top:10px; display:flex; justify-content:flex-end;">
+                        <button type="button" class="btn-filter" onclick="resetNotaStyleDefault()">🔄 Reset Ukuran Default</button>
+                    </div>
                 </div>
-                <div class="receipt-meta" id="notaMeta"></div>
-                <div class="receipt-items" id="notaItems"></div>
-                <div class="receipt-totals" id="notaTotals"></div>
-                <div class="receipt-footer">
-                    Terima kasih telah berbelanja!<br>
-                    Simpan nota ini sebagai bukti transaksi yang sah.
+
+                <!-- KANAN: Live Pratinjau Struk -->
+                <div>
+                    <div id="printArea" class="receipt-box">
+                        <div class="receipt-header">
+                            <img id="notaLogo" alt="Logo" style="display:none; max-width:120px; max-height:70px; margin:0 auto 6px;">
+                            <h3 id="notaNamaToko">YUDA e-POS</h3>
+                            <p id="notaSubToko">Smart Cashier • Stok Cat • Colourant</p>
+                            <p id="notaAlamatToko" style="font-size:12px;"></p>
+                        </div>
+                        <div class="receipt-meta" id="notaMeta"></div>
+                        <div class="receipt-items" id="notaItems"></div>
+                        <div class="receipt-totals" id="notaTotals"></div>
+                        <div class="receipt-footer" id="notaFooterBox">
+                            Terima kasih telah berbelanja!<br>
+                            Simpan nota ini sebagai bukti transaksi yang sah.
+                        </div>
+                    </div>
                 </div>
             </div>
 
-            <div class="btn-group" style="margin-top:14px; margin-bottom:0;">
+            <div class="btn-group" style="margin-top:16px; margin-bottom:0;">
                 <button class="btn btn-wa" onclick="kirimGambarNotaKeWA()">🖼️ Kirim Gambar Nota (WA)</button>
                 <button class="btn btn-save" onclick="simpanGambarNota()">📥 Simpan Gambar (PNG)</button>
-                <button class="btn btn-print" onclick="window.print()">🖨️ Cetak Struk</button>
+                <button class="btn btn-print" onclick="window.print()">🖨️ Cetak Struk (58mm)</button>
                 <button class="btn" style="background:linear-gradient(135deg,#0d9488,#0f766e);" onclick="kirimNotaKeWA()">💬 Kirim Teks WA</button>
             </div>
         </div>
@@ -1919,7 +2154,17 @@
             LAST_CASHIER: 'yuda_last_cashier_v1',
             AUTH_USER: 'yuda_auth_session_v1',
             GSHEET_URL: 'yuda_gsheet_webapp_url_v2',
+            NOTA_STYLE: 'yuda_nota_style_5parts_v1',
             THEME: 'themeMode'
+        };
+
+        // Konfigurasi default 5 bagian nota sesuai kesepakatan hierarki
+        const DEFAULT_NOTA_STYLE = {
+            p1Size: 42, p1Weight: 900, // Bagian 1: Judul Utama (YUDA e-POS)
+            p2Size: 36, p2Weight: 900, // Bagian 2: Smart Cashier, No. Nota, Alamat, Pelanggan
+            p3Size: 38, p3Weight: 900, // Bagian 3: Daftar Belanja (Rain Block, Kaleng, dll)
+            p4Size: 38, p4Weight: 900, // Bagian 4: Total & Grand Total
+            p5Size: 38, p5Weight: 900  // Bagian 5: Penutup (Terima Kasih)
         };
 
         const USER_ACCOUNTS = [
@@ -2006,6 +2251,100 @@
         function safeRemoveItem(key) {
             try { window.localStorage.removeItem(key); }
             catch (e) { delete memoryFallbackStorage[key]; }
+        }
+
+        // ===== PENGATURAN KUSTOMISASI 5 BAGIAN NOTA =====
+        function getNotaStyleConfig() {
+            const raw = safeGetItem(STORAGE_KEYS.NOTA_STYLE);
+            if (!raw) return { ...DEFAULT_NOTA_STYLE };
+            try {
+                const parsed = JSON.parse(raw);
+                return { ...DEFAULT_NOTA_STYLE, ...parsed };
+            } catch (e) {
+                return { ...DEFAULT_NOTA_STYLE };
+            }
+        }
+
+        function loadNotaStyleToControls() {
+            const cfg = getNotaStyleConfig();
+            const map = [
+                ['notaSize1', cfg.p1Size], ['notaWeight1', cfg.p1Weight],
+                ['notaSize2', cfg.p2Size], ['notaWeight2', cfg.p2Weight],
+                ['notaSize3', cfg.p3Size], ['notaWeight3', cfg.p3Weight],
+                ['notaSize4', cfg.p4Size], ['notaWeight4', cfg.p4Weight],
+                ['notaSize5', cfg.p5Size], ['notaWeight5', cfg.p5Weight]
+            ];
+            map.forEach(([id, val]) => {
+                const el = document.getElementById(id);
+                if (el) el.value = String(val);
+            });
+            applyNotaStyleToPreview(cfg);
+        }
+
+        function onNotaStyleChange() {
+            const cfg = {
+                p1Size: Number(document.getElementById('notaSize1').value) || 42,
+                p1Weight: Number(document.getElementById('notaWeight1').value) || 900,
+                p2Size: Number(document.getElementById('notaSize2').value) || 36,
+                p2Weight: Number(document.getElementById('notaWeight2').value) || 900,
+                p3Size: Number(document.getElementById('notaSize3').value) || 38,
+                p3Weight: Number(document.getElementById('notaWeight3').value) || 900,
+                p4Size: Number(document.getElementById('notaSize4').value) || 38,
+                p4Weight: Number(document.getElementById('notaWeight4').value) || 900,
+                p5Size: Number(document.getElementById('notaSize5').value) || 38,
+                p5Weight: Number(document.getElementById('notaWeight5').value) || 900
+            };
+            safeSetItem(STORAGE_KEYS.NOTA_STYLE, JSON.stringify(cfg));
+            applyNotaStyleToPreview(cfg);
+        }
+
+        function resetNotaStyleDefault() {
+            safeSetItem(STORAGE_KEYS.NOTA_STYLE, JSON.stringify(DEFAULT_NOTA_STYLE));
+            loadNotaStyleToControls();
+            showToast('🔄 Ukuran & ketebalan nota dikembalikan ke pengaturan default!', 'info');
+        }
+
+        function applyNotaStyleToPreview(cfg) {
+            // Skala proporsional untuk kotak pratinjau layar (basis 576px -> ~340px)
+            const scale = 0.36;
+            const titleEl = document.getElementById('notaNamaToko');
+            const subEl = document.getElementById('notaSubToko');
+            const addrEl = document.getElementById('notaAlamatToko');
+            const metaEl = document.getElementById('notaMeta');
+            const itemsEl = document.getElementById('notaItems');
+            const totalsEl = document.getElementById('notaTotals');
+            const footerEl = document.getElementById('notaFooterBox');
+
+            if (titleEl) {
+                titleEl.style.fontSize = Math.round(cfg.p1Size * scale) + 'px';
+                titleEl.style.fontWeight = String(cfg.p1Weight);
+            }
+            [subEl, addrEl, metaEl].forEach(el => {
+                if (el) {
+                    el.style.fontSize = Math.round(cfg.p2Size * scale) + 'px';
+                    el.style.fontWeight = String(cfg.p2Weight);
+                }
+            });
+            if (itemsEl) {
+                itemsEl.style.fontSize = Math.round(cfg.p3Size * scale) + 'px';
+                itemsEl.style.fontWeight = String(cfg.p3Weight);
+                itemsEl.querySelectorAll('.receipt-item-name, .receipt-item-calc, div').forEach(child => {
+                    child.style.fontSize = Math.round(cfg.p3Size * scale) + 'px';
+                    child.style.fontWeight = String(cfg.p3Weight);
+                });
+            }
+            if (totalsEl) {
+                totalsEl.style.fontSize = Math.round(cfg.p4Size * scale) + 'px';
+                totalsEl.style.fontWeight = String(cfg.p4Weight);
+                totalsEl.querySelectorAll('div, .grand').forEach(child => {
+                    child.style.fontSize = Math.round(cfg.p4Size * scale) + 'px';
+                    child.style.fontWeight = String(cfg.p4Weight);
+                });
+            }
+            if (footerEl) {
+                footerEl.style.fontSize = Math.round(cfg.p5Size * scale) + 'px';
+                footerEl.style.fontWeight = String(cfg.p5Weight);
+            }
         }
 
         // ===== CLOUD STATUS UI =====
@@ -2700,7 +3039,7 @@
         function setPending(a) { safeSetItem('yuda_pending_v1', JSON.stringify(a)); updatePendingBadge(); }
         function updatePendingBadge() {
             const b = document.getElementById('btnPendingList'); if (b) b.textContent = `📂 Daftar Pending (${getPending().length})`;
-            const p = document.getElementById('btnProsesTrx'); if (p) p.innerHTML = activePendingId ? '✅ Transaksi Selesai &amp; Cetak Nota' : '✅ Bayar &amp; Cetak Nota';
+            const p = document.getElementById('btnProsesTrx'); if (p) p.innerHTML = activePendingId ? '✅ Transaksi Selesai &amp; Review Nota' : '✅ Bayar &amp; Review Nota';
         }
         window.addEventListener('load', updatePendingBadge);
         function simpanPending() {
@@ -2962,7 +3301,7 @@
 
         function simpanNamaKasir() { safeSetItem(STORAGE_KEYS.LAST_CASHIER, document.getElementById('posKasir').value || ''); }
 
-        // ===== NOTA DIGITAL & WHATSAPP =====
+        // ===== NOTA DIGITAL, REVIEW 5 BAGIAN & WHATSAPP =====
         function bukaNotaModal(trx) {
             activeReceipt = trx;
             const shopName = safeGetItem('shopName') || 'YUDA e-POS';
@@ -2982,7 +3321,7 @@
                 <div>Pembayaran: ${escapeHtml(trx.metode || 'Tunai')}</div>
             `;
             document.getElementById('notaItems').innerHTML = (trx.items || []).map(it => {
-                const infoWarna = it.kodeWarna ? `<div style="font-size:10.5px; color:#374151;">Kode Warna: <strong>${escapeHtml(it.kodeWarna)}</strong></div>` : '';
+                const infoWarna = it.kodeWarna ? `<div>Kode Warna: <strong>${escapeHtml(it.kodeWarna)}</strong></div>` : '';
                 return `
                     <div class="receipt-item-row">
                         <div class="receipt-item-name">${escapeHtml(it.barang)} (${escapeHtml(it.base)} - ${escapeHtml(it.packaging)})</div>
@@ -3003,6 +3342,7 @@
                 ${ongkirTotalsHtml(trx)}
                 ${trx.pending ? '<div><span>STATUS</span><span>BELUM DIBAYAR</span></div>' : `<div><span>BAYAR (${escapeHtml(trx.metode || 'Tunai')})</span><span>${rupiah(trx.tunai)}</span></div><div><span>KEMBALIAN</span><span>${rupiah(trx.kembalian)}</span></div>`}
             `;
+            loadNotaStyleToControls();
             document.getElementById('modalNota').classList.add('show');
         }
         function closeNotaModal() { document.getElementById('modalNota').classList.remove('show'); }
@@ -3028,92 +3368,157 @@
         function buatCanvasNota(trx) {
             const shopName = (safeGetItem('shopName') || 'YUDA e-POS').toUpperCase();
             const shopSub = safeGetItem('shopSubtitle') || 'Smart Cashier • Stok Cat • Colourant';
-            const W = 640, padX = 36, innerW = W - padX * 2;
+            const W = 576, padX = 24, innerW = W - padX * 2;
             const tempCanvas = document.createElement('canvas');
             const tCtx = tempCanvas.getContext('2d');
-            tCtx.font = 'bold 26px "Courier New", monospace';
-            const titleLines = wrapCanvasText(tCtx, shopName, innerW);
-            tCtx.font = '16px "Courier New", monospace';
-            const subLines = wrapCanvasText(tCtx, shopSub, innerW);
-            tCtx.font = '15px "Courier New", monospace';
-            const contactLines = shopContactLines().flatMap(l => wrapCanvasText(tCtx, l, innerW));
-            const logoOk = !!(shopLogoImg && shopLogoImg.complete && shopLogoImg.naturalWidth > 0); const logoH = 90;
 
+            // Ambil pengaturan 5 bagian nota dari panel review
+            const cfg = getNotaStyleConfig();
+            const FONT_PART1 = `${cfg.p1Weight} ${cfg.p1Size}px "Courier New", monospace`; // Bagian 1: YUDA e-POS
+            const FONT_PART2 = `${cfg.p2Weight} ${cfg.p2Size}px "Courier New", monospace`; // Bagian 2: Smart Cashier, No. Nota, Alamat, Info Pelanggan
+            const FONT_PART3 = `${cfg.p3Weight} ${cfg.p3Size}px "Courier New", monospace`; // Bagian 3: Daftar Belanja (Rain Block, Kaleng, dll)
+            const FONT_PART4 = `${cfg.p4Weight} ${cfg.p4Size}px "Courier New", monospace`; // Bagian 4: Total & Grand Total
+            const FONT_PART5 = `${cfg.p5Weight} ${cfg.p5Size}px "Courier New", monospace`; // Bagian 5: Penutup (Terima Kasih)
+
+            const LH_P1 = Math.round(cfg.p1Size * 1.22);
+            const LH_P2 = Math.round(cfg.p2Size * 1.22);
+            const LH_P3 = Math.round(cfg.p3Size * 1.22);
+            const LH_P4 = Math.round(cfg.p4Size * 1.22);
+            const LH_P5 = Math.round(cfg.p5Size * 1.22);
+
+            tCtx.font = FONT_PART1;
+            const titleLines = wrapCanvasText(tCtx, shopName, innerW);
+
+            tCtx.font = FONT_PART2;
+            const subLines = wrapCanvasText(tCtx, shopSub, innerW);
+            const contactLines = shopContactLines().flatMap(l => wrapCanvasText(tCtx, l, innerW));
+            const logoOk = !!(shopLogoImg && shopLogoImg.complete && shopLogoImg.naturalWidth > 0);
+            const logoH = 90;
+
+            const metaRawRows = [
+                `No. Nota: ${trx.noNota}`,
+                `Tanggal: ${trx.tanggal} ${trx.waktu || ''}`,
+                `Kasir: ${trx.kasir || 'Kasir'}`,
+                `Pelanggan: ${trx.pelanggan || 'Pelanggan Umum'}`,
+                ...(trx.alamat ? [`Alamat: ${trx.alamat}`] : []),
+                ...(trx.wa ? [`WhatsApp: ${trx.wa}`] : []),
+                `Metode: ${trx.metode || 'Tunai'}`
+            ];
+            tCtx.font = FONT_PART2;
+            const metaLines = metaRawRows.flatMap(r => wrapCanvasText(tCtx, r, innerW));
+
+            tCtx.font = FONT_PART3;
             let itemBlocks = (trx.items || []).map(it => {
-                tCtx.font = 'bold 18px "Courier New", monospace';
-                return { item: it, nameLines: wrapCanvasText(tCtx, `${it.barang} (${it.base} - ${it.packaging})`, innerW) };
+                const nameLines = wrapCanvasText(tCtx, `${it.barang} (${it.base} - ${it.packaging})`, innerW);
+                const warnaLines = it.kodeWarna ? wrapCanvasText(tCtx, `Kode Warna: ${it.kodeWarna}`, innerW) : [];
+                return { item: it, nameLines, warnaLines };
             });
 
-            let estHeight = 60 + titleLines.length * 32 + subLines.length * 22 + 30 + 6 * 26 + 28 + contactLines.length * 20 + (logoOk ? logoH + 20 : 0);
-            itemBlocks.forEach(b => { estHeight += b.nameLines.length * 24 + (b.item.kodeWarna ? 24 : 0) + 28 + 12; });
-            estHeight += 24 + ((Number(trx.diskon) || 0) > 0 ? 52 : 0) + 36 + 28 + 28 + 30 + 85 + (trxOngkir(trx).o > 0 ? 62 : (trxOngkir(trx).gratis ? 28 : 0));
+            tCtx.font = FONT_PART5;
+            const footerLines1 = wrapCanvasText(tCtx, 'Terima kasih telah berbelanja!', innerW);
+            const footerLines2 = wrapCanvasText(tCtx, 'Simpan nota ini sebagai bukti transaksi yang sah.', innerW);
+
+            let estHeight = 56 + (logoOk ? logoH + 24 : 0);
+            estHeight += titleLines.length * LH_P1 + subLines.length * LH_P2 + contactLines.length * LH_P2 + 32;
+            estHeight += metaLines.length * LH_P2 + 32;
+            itemBlocks.forEach(b => {
+                estHeight += b.nameLines.length * LH_P3 + b.warnaLines.length * LH_P3 + LH_P3 + 16;
+            });
+            estHeight += 28;
+            if ((Number(trx.diskon) || 0) > 0) estHeight += LH_P4 * 2;
+            const ong = trxOngkir(trx);
+            if (ong.o > 0) estHeight += LH_P4 * 2;
+            estHeight += LH_P4;
+            if (ong.gratis) estHeight += LH_P4;
+            if (trx.pending) estHeight += LH_P4;
+            else estHeight += LH_P4 * 2;
+            estHeight += 36 + (footerLines1.length + footerLines2.length) * LH_P5 + 36;
 
             const canvas = document.createElement('canvas');
             canvas.width = W; canvas.height = estHeight;
             const ctx = canvas.getContext('2d');
             ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, W, estHeight);
-            ctx.strokeStyle = '#e5e7eb'; ctx.lineWidth = 2; ctx.strokeRect(10, 10, W - 20, estHeight - 20);
 
             let y = 52;
             const drawDashedLine = (posY) => {
-                ctx.save(); ctx.strokeStyle = '#9ca3af'; ctx.lineWidth = 1.5; ctx.setLineDash([6, 5]);
+                ctx.save(); ctx.strokeStyle = '#000000'; ctx.lineWidth = 2; ctx.setLineDash([8, 6]);
                 ctx.beginPath(); ctx.moveTo(padX, posY); ctx.lineTo(W - padX, posY); ctx.stroke(); ctx.restore();
             };
 
-            if (logoOk) { const r = Math.min(220 / shopLogoImg.naturalWidth, logoH / shopLogoImg.naturalHeight); const lw = shopLogoImg.naturalWidth * r, lh = shopLogoImg.naturalHeight * r; ctx.drawImage(shopLogoImg, (W - lw) / 2, 26, lw, lh); y = 26 + logoH + 34; }
-            ctx.fillStyle = '#111827'; ctx.textAlign = 'center'; ctx.font = 'bold 26px "Courier New", monospace';
-            titleLines.forEach(line => { ctx.fillText(line, W / 2, y); y += 32; });
-            ctx.fillStyle = '#4b5563'; ctx.font = '16px "Courier New", monospace';
-            subLines.forEach(line => { ctx.fillText(line, W / 2, y); y += 22; });
-            ctx.font = '15px "Courier New", monospace'; contactLines.forEach(line => { ctx.fillText(line, W / 2, y); y += 20; });
-            y += 8; drawDashedLine(y); y += 28;
+            if (logoOk) {
+                const r = Math.min(220 / shopLogoImg.naturalWidth, logoH / shopLogoImg.naturalHeight);
+                const lw = shopLogoImg.naturalWidth * r, lh = shopLogoImg.naturalHeight * r;
+                ctx.drawImage(shopLogoImg, (W - lw) / 2, 24, lw, lh);
+                y = 24 + logoH + 40;
+            }
 
-            ctx.textAlign = 'left'; ctx.fillStyle = '#1f2937'; ctx.font = '17px "Courier New", monospace';
-            [
-                `No. Nota   : ${trx.noNota}`,
-                `Tanggal    : ${trx.tanggal} ${trx.waktu || ''}`,
-                `Kasir      : ${trx.kasir || 'Kasir'}`,
-                `Pelanggan  : ${trx.pelanggan || 'Pelanggan Umum'}`,
-                ...(trx.wa ? [`WhatsApp   : ${trx.wa}`] : []),
-                `Pembayaran : ${trx.metode || 'Tunai'}`
-            ].forEach(row => { ctx.fillText(row, padX, y); y += 26; });
-            y += 6; drawDashedLine(y); y += 28;
+            // BAGIAN 1: Judul Utama (YUDA e-POS)
+            ctx.fillStyle = '#000000'; ctx.textAlign = 'center'; ctx.font = FONT_PART1;
+            titleLines.forEach(line => { ctx.fillText(line, W / 2, y); y += LH_P1; });
 
+            // BAGIAN 2: Smart Cashier & Info Toko
+            ctx.font = FONT_PART2;
+            subLines.forEach(line => { ctx.fillText(line, W / 2, y); y += LH_P2; });
+            contactLines.forEach(line => { ctx.fillText(line, W / 2, y); y += LH_P2; });
+
+            y += 6; drawDashedLine(y); y += 38;
+
+            // BAGIAN 2 (Lanjutan): Nomor Nota, Tanggal, Kasir, Pelanggan, Alamat
+            ctx.textAlign = 'left'; ctx.fillStyle = '#000000'; ctx.font = FONT_PART2;
+            metaLines.forEach(row => { ctx.fillText(row, padX, y); y += LH_P2; });
+
+            y += 6; drawDashedLine(y); y += 38;
+
+            // BAGIAN 3: Daftar Belanja (Produk, Kaleng, Qty x Harga)
+            ctx.fillStyle = '#000000'; ctx.font = FONT_PART3;
             itemBlocks.forEach(b => {
                 const it = b.item;
-                ctx.fillStyle = '#111827'; ctx.font = 'bold 18px "Courier New", monospace'; ctx.textAlign = 'left';
-                b.nameLines.forEach(nl => { ctx.fillText(nl, padX, y); y += 24; });
-                if (it.kodeWarna) { ctx.fillStyle = '#374151'; ctx.font = '16px "Courier New", monospace'; ctx.fillText(`Kode Warna: ${it.kodeWarna}`, padX, y); y += 24; }
-                ctx.fillStyle = '#374151'; ctx.font = '17px "Courier New", monospace';
-                ctx.textAlign = 'left'; ctx.fillText(`${it.qty} x ${rupiah(it.harga)}`, padX, y);
-                ctx.textAlign = 'right'; ctx.fillText(rupiah(it.subtotal), W - padX, y); y += 32;
+                ctx.textAlign = 'left';
+                b.nameLines.forEach(nl => { ctx.fillText(nl, padX, y); y += LH_P3; });
+
+                if (b.warnaLines.length > 0) {
+                    b.warnaLines.forEach(wl => { ctx.fillText(wl, padX, y); y += LH_P3; });
+                }
+
+                ctx.textAlign = 'left'; ctx.fillText(`${it.qty}x${rupiah(it.harga)}`, padX, y);
+                ctx.textAlign = 'right'; ctx.fillText(rupiah(it.subtotal), W - padX, y);
+                y += LH_P3 + 14;
             });
-            drawDashedLine(y - 8); y += 20;
 
+            drawDashedLine(y - 8); y += 32;
+
+            // BAGIAN 4: Total, Grand Total, Bayar & Kembalian
+            ctx.fillStyle = '#000000'; ctx.font = FONT_PART4;
             if ((Number(trx.diskon) || 0) > 0) {
-                ctx.fillStyle = '#374151'; ctx.font = '17px "Courier New", monospace';
-                ctx.textAlign = 'left'; ctx.fillText('SUBTOTAL', padX, y); ctx.textAlign = 'right'; ctx.fillText(rupiah(trx.subtotalBelanja || trx.grandTotal + trx.diskon), W - padX, y); y += 26;
-                ctx.textAlign = 'left'; ctx.fillText('DISKON', padX, y); ctx.textAlign = 'right'; ctx.fillText(`- ${rupiah(trx.diskon)}`, W - padX, y); y += 28;
+                ctx.textAlign = 'left'; ctx.fillText('SUBTOTAL', padX, y); ctx.textAlign = 'right'; ctx.fillText(rupiah(trx.subtotalBelanja || trx.grandTotal + trx.diskon), W - padX, y); y += LH_P4;
+                ctx.textAlign = 'left'; ctx.fillText('DISKON', padX, y); ctx.textAlign = 'right'; ctx.fillText(`-${rupiah(trx.diskon)}`, W - padX, y); y += LH_P4;
             }
-            const ong = trxOngkir(trx);
             if (ong.o > 0) {
-                ctx.fillStyle = '#374151'; ctx.font = '17px "Courier New", monospace';
-                ctx.textAlign = 'left'; ctx.fillText('TOTAL BELANJA', padX, y); ctx.textAlign = 'right'; ctx.fillText(rupiah(trx.grandTotal), W - padX, y); y += 26;
-                ctx.textAlign = 'left'; ctx.fillText('ONGKIR', padX, y); ctx.textAlign = 'right'; ctx.fillText(rupiah(ong.o), W - padX, y); y += 30;
+                ctx.textAlign = 'left'; ctx.fillText('TOTAL BELANJA', padX, y); ctx.textAlign = 'right'; ctx.fillText(rupiah(trx.grandTotal), W - padX, y); y += LH_P4;
+                ctx.textAlign = 'left'; ctx.fillText('ONGKIR', padX, y); ctx.textAlign = 'right'; ctx.fillText(rupiah(ong.o), W - padX, y); y += LH_P4;
             }
-            ctx.fillStyle = '#000000'; ctx.font = 'bold 22px "Courier New", monospace';
-            ctx.textAlign = 'left'; ctx.fillText(ong.o > 0 ? 'TOTAL BAYAR' : 'GRAND TOTAL', padX, y); ctx.textAlign = 'right'; ctx.fillText(rupiah(ong.total), W - padX, y); y += 32;
-            if (ong.gratis) { ctx.fillStyle = '#374151'; ctx.font = '17px "Courier New", monospace'; ctx.textAlign = 'left'; ctx.fillText('ONGKIR', padX, y); ctx.textAlign = 'right'; ctx.fillText('GRATIS', W - padX, y); y += 28; }
-            ctx.fillStyle = '#1f2937'; ctx.font = '18px "Courier New", monospace';
-            if (trx.pending) { ctx.textAlign = 'left'; ctx.fillText('STATUS', padX, y); ctx.textAlign = 'right'; ctx.fillText('BELUM DIBAYAR', W - padX, y); y += 26; } else {
-            ctx.textAlign = 'left'; ctx.fillText(`BAYAR (${trx.metode || 'Tunai'})`, padX, y); ctx.textAlign = 'right'; ctx.fillText(rupiah(trx.tunai), W - padX, y); y += 28;
-            ctx.textAlign = 'left'; ctx.fillText('KEMBALIAN', padX, y); ctx.textAlign = 'right'; ctx.fillText(rupiah(trx.kembalian), W - padX, y); y += 26;
-            }
-            drawDashedLine(y); y += 28;
 
-            ctx.fillStyle = '#4b5563'; ctx.font = '15px "Courier New", monospace'; ctx.textAlign = 'center';
-            ctx.fillText('Terima kasih telah berbelanja!', W / 2, y); y += 22;
-            ctx.fillText('Simpan nota ini sebagai bukti transaksi yang sah.', W / 2, y);
+            ctx.textAlign = 'left'; ctx.fillText(ong.o > 0 ? 'TOTAL BAYAR' : 'GRAND TOTAL', padX, y);
+            ctx.textAlign = 'right'; ctx.fillText(rupiah(ong.total), W - padX, y);
+            y += LH_P4;
+
+            if (ong.gratis) {
+                ctx.textAlign = 'left'; ctx.fillText('ONGKIR', padX, y); ctx.textAlign = 'right'; ctx.fillText('GRATIS', W - padX, y); y += LH_P4;
+            }
+            if (trx.pending) {
+                ctx.textAlign = 'left'; ctx.fillText('STATUS', padX, y); ctx.textAlign = 'right'; ctx.fillText('BELUM DIBAYAR', W - padX, y); y += LH_P4;
+            } else {
+                ctx.textAlign = 'left'; ctx.fillText(`BAYAR (${trx.metode || 'Tunai'})`, padX, y); ctx.textAlign = 'right'; ctx.fillText(rupiah(trx.tunai), W - padX, y); y += LH_P4;
+                ctx.textAlign = 'left'; ctx.fillText('KEMBALIAN', padX, y); ctx.textAlign = 'right'; ctx.fillText(rupiah(trx.kembalian), W - padX, y); y += LH_P4;
+            }
+
+            drawDashedLine(y - 6); y += 38;
+
+            // BAGIAN 5: Pesan Penutup (Terima Kasih)
+            ctx.fillStyle = '#000000'; ctx.font = FONT_PART5; ctx.textAlign = 'center';
+            footerLines1.forEach(line => { ctx.fillText(line, W / 2, y); y += LH_P5; });
+            footerLines2.forEach(line => { ctx.fillText(line, W / 2, y); y += LH_P5; });
+
             return canvas;
         }
 
@@ -3990,50 +4395,56 @@
             const log = tintaLog[idx];
             const tintaObj = masterTinta.find(t => t.kode === log.kode);
             if (tintaObj) {
-                if (log.jenis === 'masuk') tintaObj.stok = Math.max(0, tintaObj.stok - (Number(log.qtyMasuk) || 0));
-                else tintaObj.stok += (Number(log.qtyKeluar) || 0);
+                if (log.jenis === 'masuk') tintaObj.stok = Math.max(0, tintaObj.stok - log.qtyMasuk);
+                else tintaObj.stok += log.qtyKeluar;
                 saveMasterTinta();
             }
             tintaLog.splice(idx, 1); saveTintaLog();
+            syncToGoogleSheets('HAPUS_MUTASI_TINTA', log);
             onSelectColourant(); renderTabelRekapTinta(); renderTabelMutasiTinta();
-            showToast('🗑️ Riwayat mutasi tinta dihapus & stok disesuaikan', 'warning');
+            showToast('🗑️ Riwayat mutasi tinta dihapus & stok dikembalikan', 'warning');
         }
 
         function renderTabelRekapTinta() {
             const totalMasuk = tintaLog.reduce((s, l) => s + (Number(l.qtyMasuk) || 0), 0);
             const totalKeluar = tintaLog.reduce((s, l) => s + (Number(l.qtyKeluar) || 0), 0);
-            const sisaStok = masterTinta.reduce((s, t) => s + (Number(t.stok) || 0), 0);
-            const nilaiStokAktif = masterTinta.reduce((s, t) => s + ((Number(t.stok) || 0) * (Number(t.harga) || 0)), 0);
+            const sisaTinta = masterTinta.reduce((s, t) => s + (Number(t.stok) || 0), 0);
+            const nilaiAset = masterTinta.reduce((s, t) => s + ((Number(t.stok) || 0) * (Number(t.harga) || 0)), 0);
 
             document.getElementById('tintaKpiMasuk').textContent = totalMasuk;
             document.getElementById('tintaKpiKeluar').textContent = totalKeluar;
-            document.getElementById('tintaKpiSisa').textContent = sisaStok;
-            document.getElementById('tintaKpiNilai').textContent = rupiah(nilaiStokAktif);
+            document.getElementById('tintaKpiSisa').textContent = sisaTinta;
+            document.getElementById('tintaKpiNilai').textContent = rupiah(nilaiAset);
 
             const tbody = document.querySelector('#tabelRekapTinta tbody');
-            let html = masterTinta.map((t, idx) => {
-                const masukPerKode = tintaLog.filter(l => l.kode === t.kode).reduce((s, l) => s + (Number(l.qtyMasuk) || 0), 0);
-                const keluarPerKode = tintaLog.filter(l => l.kode === t.kode).reduce((s, l) => s + (Number(l.qtyKeluar) || 0), 0);
-                const nilaiPerKode = (Number(t.stok) || 0) * (Number(t.harga) || 0);
+            let sumM = 0, sumK = 0, sumS = 0, sumNilai = 0;
+
+            const rows = masterTinta.map((t, idx) => {
+                const m = tintaLog.filter(l => l.kode === t.kode).reduce((s, l) => s + (Number(l.qtyMasuk) || 0), 0);
+                const k = tintaLog.filter(l => l.kode === t.kode).reduce((s, l) => s + (Number(l.qtyKeluar) || 0), 0);
+                const nilai = t.stok * t.harga;
+                sumM += m; sumK += k; sumS += t.stok; sumNilai += nilai;
+
                 const statusBadge = t.stok === 0 ? '<span class="badge-status badge-habis">Habis</span>' :
                     (t.stok <= 2 ? '<span class="badge-status badge-menipis">Menipis</span>' : '<span class="badge-status badge-aman">Aman</span>');
+
                 return `
                     <tr>
                         <td>${idx + 1}</td>
                         <td><strong>${escapeHtml(t.kode)}</strong></td>
                         <td style="text-align:left;"><span class="barang-label"><span class="barang-color" style="background:${t.color};"></span>${escapeHtml(t.nama)}</span></td>
                         <td>${rupiah(t.harga)}</td>
-                        <td>${masukPerKode}</td>
-                        <td>${keluarPerKode}</td>
+                        <td style="color:var(--success);">${m}</td>
+                        <td style="color:var(--warning);">${k}</td>
                         <td><strong>${t.stok}</strong></td>
-                        <td>${rupiah(nilaiPerKode)}</td>
+                        <td>${rupiah(nilai)}</td>
                         <td>${statusBadge}</td>
                     </tr>
                 `;
             }).join('');
 
-            html += `<tr class="total-row"><td colspan="4">TOTAL KESELURUHAN TINTA</td><td>${totalMasuk}</td><td>${totalKeluar}</td><td>${sisaStok}</td><td>${rupiah(nilaiStokAktif)}</td><td></td></tr>`;
-            tbody.innerHTML = html;
+            const totalRow = `<tr class="total-row"><td colspan="4">TOTAL KESELURUHAN (15 COLOURANT)</td><td>${sumM}</td><td>${sumK}</td><td>${sumS}</td><td>${rupiah(sumNilai)}</td><td></td></tr>`;
+            tbody.innerHTML = rows + totalRow;
         }
 
         function renderTabelMutasiTinta() {
@@ -4042,9 +4453,9 @@
             const kw = (document.getElementById('cariMutasiTinta').value || '').toLowerCase();
 
             const filtered = tintaLog.filter(l => {
-                if (filterJenis !== 'all' && l.jenis !== filterJenis) return false;
-                if (kw && !l.kode.toLowerCase().includes(kw) && !l.nama.toLowerCase().includes(kw) && !(l.catatan || '').toLowerCase().includes(kw)) return false;
-                return true;
+                const matchJenis = filterJenis === 'all' || l.jenis === filterJenis;
+                const matchKw = l.kode.toLowerCase().includes(kw) || l.nama.toLowerCase().includes(kw) || (l.catatan || '').toLowerCase().includes(kw);
+                return matchJenis && matchKw;
             });
 
             if (filtered.length === 0) {
@@ -4053,22 +4464,20 @@
             }
 
             tbody.innerHTML = filtered.map((l, idx) => {
-                const tintaRef = masterTinta.find(t => t.kode === l.kode);
-                const pigment = tintaRef ? tintaRef.color : '#0284c7';
-                const badge = l.jenis === 'masuk' ? '<span class="badge-status badge-masuk">📥 Masuk</span>' : '<span class="badge-status badge-keluar">📤 Keluar</span>';
+                const badge = l.jenis === 'masuk' ? '<span class="badge-status badge-masuk">Masuk</span>' : '<span class="badge-status badge-keluar">Keluar</span>';
                 return `
                     <tr>
                         <td>${idx + 1}</td>
                         <td>${escapeHtml(l.tanggal)}</td>
                         <td><strong>${escapeHtml(l.kode)}</strong></td>
-                        <td style="text-align:left;"><span class="barang-label"><span class="barang-color" style="background:${pigment};"></span>${escapeHtml(l.nama)}</span></td>
+                        <td style="text-align:left;">${escapeHtml(l.nama)}</td>
                         <td>${badge}</td>
-                        <td>${l.qtyMasuk || '-'}</td>
-                        <td>${l.qtyKeluar || '-'}</td>
+                        <td>${l.qtyMasuk || 0}</td>
+                        <td>${l.qtyKeluar || 0}</td>
                         <td>${rupiah(l.harga)}</td>
                         <td><strong>${rupiah(l.totalNilai)}</strong></td>
                         <td style="text-align:left;">${escapeHtml(l.catatan || '-')}</td>
-                        <td><button class="btn-action-sm btn-hapus" onclick="hapusMutasiTinta('${l.id}')" title="Hapus Mutasi">🗑️</button></td>
+                        <td><button class="btn-action-sm btn-hapus" onclick="hapusMutasiTinta('${l.id}')">🗑️</button></td>
                     </tr>
                 `;
             }).join('');
@@ -4076,335 +4485,324 @@
 
         function eksporTintaExcel() {
             if (typeof XLSX === 'undefined') { showToast('⚠️ Library Excel tidak tersedia saat offline', 'warning'); return; }
-            const rekapRows = masterTinta.map(t => ({
-                'Kode': t.kode, 'Nama Colourant': t.nama, 'Harga Satuan': t.harga,
-                'Total Masuk': tintaLog.filter(l => l.kode === t.kode).reduce((s, l) => s + (Number(l.qtyMasuk) || 0), 0),
-                'Total Keluar': tintaLog.filter(l => l.kode === t.kode).reduce((s, l) => s + (Number(l.qtyKeluar) || 0), 0),
+            const wb = XLSX.utils.book_new();
+            const rekapData = masterTinta.map((t, i) => ({
+                'No': i + 1, 'Kode Colourant': t.kode, 'Nama Tinta': t.nama, 'Harga Satuan': t.harga,
                 'Sisa Stok': t.stok, 'Total Nilai Stok': t.stok * t.harga
             }));
-            const mutasiRows = tintaLog.map(l => ({
-                'Tanggal': l.tanggal, 'Kode': l.kode, 'Nama Colourant': l.nama,
+            const mutasiData = tintaLog.map((l, i) => ({
+                'No': i + 1, 'Tanggal': l.tanggal, 'Kode': l.kode, 'Nama Tinta': l.nama,
                 'Jenis': l.jenis === 'masuk' ? 'Stok Masuk' : 'Barang Keluar',
-                'Jumlah Masuk': l.qtyMasuk, 'Barang Keluar': l.qtyKeluar,
-                'Harga Satuan': l.harga, 'Total Nilai': l.totalNilai, 'Catatan': l.catatan || ''
+                'Masuk': l.qtyMasuk, 'Keluar': l.qtyKeluar, 'Harga Satuan': l.harga,
+                'Total Nilai': l.totalNilai, 'Catatan': l.catatan
             }));
-            const wb = XLSX.utils.book_new();
-            XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(rekapRows), 'STOK_TINTA');
-            XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(mutasiRows), 'LOG_MUTASI_TINTA');
-            XLSX.writeFile(wb, `Laporan_Stok_Tinta_YUDA.xlsx`);
-            showToast('✅ Laporan Excel Tinta berhasil diunduh!', 'success');
+            XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(rekapData), 'Rekap Stok Tinta');
+            XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(mutasiData.length ? mutasiData : [{ Info: 'Belum ada riwayat mutasi' }]), 'Riwayat Mutasi');
+            XLSX.writeFile(wb, `Stok_Colourant_YUDA_${new Date().toISOString().slice(0, 10)}.xlsx`);
+            showToast('✅ Data stok & mutasi tinta diekspor ke Excel!', 'success');
         }
 
         // ============================================================
         // ===== MODUL 4: DETAIL PENJUALAN & LAPORAN =====
         // ============================================================
         function isiFilterTahun() {
-            const sel = document.getElementById('filterTahun');
-            const currentVal = sel.value;
-            const years = new Set([new Date().getFullYear()]);
-            salesLog.forEach(s => { if (s.tanggal) years.add(new Date(s.tanggal).getFullYear()); });
-            sel.innerHTML = '<option value="all">Semua Tahun</option>';
-            Array.from(years).sort((a, b) => b - a).forEach(y => {
-                const opt = document.createElement('option'); opt.value = String(y); opt.textContent = String(y); sel.appendChild(opt);
-            });
-            if (Array.from(years).map(String).includes(currentVal)) sel.value = currentVal;
+            const select = document.getElementById('filterTahun');
+            const tahunSet = new Set([String(new Date().getFullYear())]);
+            salesLog.forEach(s => { if (s.tanggal) tahunSet.add(s.tanggal.slice(0, 4)); });
+            const tahunArr = Array.from(tahunSet).sort((a, b) => b - a);
+            const cur = select.value;
+            select.innerHTML = '<option value="all">Semua Tahun</option>' + tahunArr.map(t => `<option value="${t}">${t}</option>`).join('');
+            if (tahunArr.includes(cur)) select.value = cur;
         }
 
         function getFilteredSales() {
-            const bln = document.getElementById('filterBulan').value;
-            const thn = document.getElementById('filterTahun').value;
+            const bulan = document.getElementById('filterBulan').value;
+            const tahun = document.getElementById('filterTahun').value;
             const kw = (document.getElementById('cariPenjualan').value || '').toLowerCase();
-            return salesLog.filter(trx => {
-                const d = new Date(trx.tanggal);
-                const mStr = String(d.getMonth() + 1).padStart(2, '0');
-                const yStr = String(d.getFullYear());
-                if (bln !== 'all' && mStr !== bln) return false;
-                if (thn !== 'all' && yStr !== thn) return false;
-                if (kw) {
-                    const itemText = (trx.items || []).map(i => `${i.barang} ${i.base} ${i.packaging} ${i.kodeWarna || ''}`).join(' ').toLowerCase();
-                    if (!(trx.noNota || '').toLowerCase().includes(kw) && !(trx.kasir || '').toLowerCase().includes(kw) &&
-                        !(trx.pelanggan || '').toLowerCase().includes(kw) && !itemText.includes(kw)) return false;
-                }
-                return true;
+
+            return salesLog.filter(s => {
+                if (!s.tanggal) return false;
+                const [y, m] = s.tanggal.split('-');
+                const matchBln = bulan === 'all' || m === bulan;
+                const matchThn = tahun === 'all' || y === tahun;
+                const itemDesc = (s.items || []).map(it => `${it.barang} ${it.base} ${it.packaging} ${it.kodeWarna || ''}`).join(' ').toLowerCase();
+                const matchKw = (s.noNota || '').toLowerCase().includes(kw) || (s.kasir || '').toLowerCase().includes(kw) ||
+                    (s.pelanggan || '').toLowerCase().includes(kw) || (s.metode || '').toLowerCase().includes(kw) || itemDesc.includes(kw);
+                return matchBln && matchThn && matchKw;
             });
         }
 
-        function resetFilterPenjualan() {
-            document.getElementById('filterBulan').value = 'all';
-            document.getElementById('filterTahun').value = 'all';
-            document.getElementById('cariPenjualan').value = '';
-            renderPenjualan();
-            showToast('🔄 Filter laporan direset', 'info');
-        }
-
-        function filterByBulanCard(month, year) {
-            document.getElementById('filterBulan').value = String(month).padStart(2, '0');
-            document.getElementById('filterTahun').value = String(year);
-            renderPenjualan();
-        }
-
         function renderPenjualan() {
-            const filtered = getFilteredSales();
-            const tbody = document.querySelector('#tabelPenjualan tbody');
-            let sumQty = 0, sumOmset = 0;
-            const itemCounter = {};
+            isiFilterTahun();
+            const list = getFilteredSales();
+            const bulan = document.getElementById('filterBulan').value;
+            const tahun = document.getElementById('filterTahun').value;
 
-            filtered.forEach(trx => {
-                sumOmset += Number(trx.grandTotal) || 0;
+            let labelPeriode = 'Semua Periode';
+            if (bulan !== 'all' && tahun !== 'all') labelPeriode = `${NAMA_BULAN[parseInt(bulan) - 1]} ${tahun}`;
+            else if (bulan !== 'all') labelPeriode = `Bulan ${NAMA_BULAN[parseInt(bulan) - 1]}`;
+            else if (tahun !== 'all') labelPeriode = `Tahun ${tahun}`;
+            document.getElementById('infoFilter').innerHTML = `<span class="badge-filter">📌 ${labelPeriode} (${list.length} nota)</span>`;
+            document.getElementById('chartPeriode').textContent = `(${labelPeriode})`;
+
+            let totalQty = 0, totalOmset = 0;
+            const itemCounter = {};
+            list.forEach(trx => {
+                totalOmset += (Number(trx.grandTotal) || 0);
                 (trx.items || []).forEach(it => {
-                    sumQty += Number(it.qty) || 0;
+                    totalQty += (Number(it.qty) || 0);
                     itemCounter[it.barang] = (itemCounter[it.barang] || 0) + (Number(it.qty) || 0);
                 });
             });
 
-            const sortedTop = Object.entries(itemCounter).sort((a, b) => b[1] - a[1]);
-            document.getElementById('salesKpiNota').textContent = filtered.length;
-            document.getElementById('salesKpiQty').textContent = sumQty;
-            document.getElementById('salesKpiOmset').textContent = rupiah(sumOmset);
-            document.getElementById('salesKpiTopItem').textContent = sortedTop.length ? `${sortedTop[0][0]} (${sortedTop[0][1]})` : '-';
+            const sortedItems = Object.entries(itemCounter).sort((a, b) => b[1] - a[1]);
+            document.getElementById('salesKpiNota').textContent = list.length;
+            document.getElementById('salesKpiQty').textContent = totalQty;
+            document.getElementById('salesKpiOmset').textContent = rupiah(totalOmset);
+            document.getElementById('salesKpiTopItem').textContent = sortedItems.length ? `${sortedItems[0][0]} (${sortedItems[0][1]})` : '-';
 
-            const bln = document.getElementById('filterBulan').value;
-            const thn = document.getElementById('filterTahun').value;
-            let infoLabel = [];
-            if (bln !== 'all') infoLabel.push(NAMA_BULAN[parseInt(bln, 10) - 1]);
-            if (thn !== 'all') infoLabel.push(thn);
-            document.getElementById('infoFilter').innerHTML = infoLabel.length ? `📌 <span class="badge-filter">${infoLabel.join(' ')}</span>` : '📌 Semua data';
-            document.getElementById('chartPeriode').textContent = infoLabel.length ? `(${infoLabel.join(' ')})` : '';
-
-            if (filtered.length === 0) {
-                tbody.innerHTML = '<tr><td colspan="10" style="padding:18px; color:var(--text-muted);">Belum ada riwayat transaksi penjualan</td></tr>';
+            const tbody = document.querySelector('#tabelPenjualan tbody');
+            if (list.length === 0) {
+                tbody.innerHTML = '<tr><td colspan="10" style="padding:18px; color:var(--text-muted);">Belum ada riwayat transaksi pada periode ini</td></tr>';
             } else {
-                let html = filtered.map((trx, idx) => {
-                    const trxQty = (trx.items || []).reduce((s, i) => s + i.qty, 0);
-                    const rincian = (trx.items || []).map(i =>
-                        `${escapeHtml(i.barang)} (${escapeHtml(i.base)}${i.kodeWarna ? ` • Warna: ${escapeHtml(i.kodeWarna)}` : ''}) ×${i.qty}`
-                    ).join(', ');
+                const rows = list.map((trx, idx) => {
+                    const qtyNota = (trx.items || []).reduce((s, it) => s + (Number(it.qty) || 0), 0);
+                    const rincian = (trx.items || []).map(it => {
+                        const kwBadge = it.kodeWarna ? ` [${escapeHtml(it.kodeWarna)}]` : '';
+                        return `${escapeHtml(it.barang)} (${escapeHtml(it.base)}/${escapeHtml(it.packaging)}${kwBadge}) ×${it.qty}`;
+                    }).join('<br>');
                     return `
                         <tr>
                             <td>${idx + 1}</td>
                             <td><strong>${escapeHtml(trx.noNota)}</strong></td>
-                            <td>${escapeHtml(trx.tanggal)} ${escapeHtml(trx.waktu || '')}</td>
-                            <td>${escapeHtml(trx.kasir || 'Kasir')}</td>
-                            <td>${escapeHtml(trx.pelanggan)}</td>
-                            <td style="text-align:left; max-width:250px; white-space:normal;">${rincian}</td>
-                            <td>${trxQty}</td>
+                            <td>${escapeHtml(trx.tanggal)}<br><small style="color:var(--text-muted);">${escapeHtml(trx.waktu || '')}</small></td>
+                            <td><strong>${escapeHtml(trx.kasir || '-')}</strong></td>
+                            <td>${escapeHtml(trx.pelanggan)}<br><small style="color:var(--text-muted);">${escapeHtml(trx.wa || '-')}</small></td>
+                            <td style="text-align:left; font-size:11.5px;">${rincian}</td>
+                            <td><strong>${qtyNota}</strong></td>
                             <td>${escapeHtml(trx.metode || 'Tunai')}</td>
-                            <td><strong>${rupiah(trx.grandTotal)}</strong></td>
+                            <td style="color:var(--success);"><strong>${rupiah(trx.grandTotal)}</strong></td>
                             <td>
-                                <button class="btn-action-sm btn-edit-data" onclick="lihatNotaById('${trx.id}')" title="Lihat & Cetak">🧾</button>
-                                <button class="btn-action-sm btn-wa-sm" onclick="kirimWaById('${trx.id}')" title="Kirim Ulang WA">📲</button>
-                                <button class="btn-action-sm btn-hapus" onclick="hapusTransaksi('${trx.id}')" title="Hapus">🗑️</button>
+                                <button class="btn-action-sm btn-edit-data" onclick="lihatNotaById('${trx.id}')" title="Lihat & Cetak Struk">🧾</button>
+                                <button class="btn-action-sm btn-wa-sm" onclick="kirimGambarNotaById('${trx.id}')" title="Kirim Gambar Nota ke WA">🖼️</button>
+                                <button class="btn-action-sm btn-hapus" onclick="hapusTransaksiById('${trx.id}')" title="Hapus Transaksi">🗑️</button>
                             </td>
                         </tr>
                     `;
                 }).join('');
-                html += `<tr class="total-row"><td colspan="6">TOTAL (${filtered.length} NOTA)</td><td>${sumQty}</td><td></td><td>${rupiah(sumOmset)}</td><td></td></tr>`;
-                tbody.innerHTML = html;
+                const totalRow = `<tr class="total-row"><td colspan="6">TOTAL PERIODE (${list.length} TRANSAKSI)</td><td>${totalQty}</td><td></td><td>${rupiah(totalOmset)}</td><td></td></tr>`;
+                tbody.innerHTML = rows + totalRow;
             }
 
-            renderChartsPenjualan(filtered);
+            renderSalesCharts(sortedItems);
             renderRekapBulanan();
         }
 
-        function lihatNotaById(id) { const trx = salesLog.find(s => s.id === id); if (trx) bukaNotaModal(trx); }
-        function kirimWaById(id) { const trx = salesLog.find(s => s.id === id); if (trx) kirimNotaKeWA(trx); }
-        function hapusTransaksi(id) {
-            const target = salesLog.find(s => s.id === id);
-            salesLog = salesLog.filter(s => s.id !== id);
-            saveSalesLog();
-            if (target) syncToGoogleSheets('HAPUS_TRANSAKSI', { noNota: target.noNota });
-            renderPenjualan();
-            showToast('🗑️ Transaksi penjualan dihapus', 'warning');
-        }
-        function hapusSemuaPenjualan() {
-            if (salesLog.length === 0) { showToast('ℹ️ Riwayat penjualan sudah kosong', 'info'); return; }
-            salesLog = []; saveSalesLog(); renderPenjualan();
-            showToast('🗑️ Seluruh riwayat penjualan dibersihkan', 'warning');
-        }
-
-        function renderChartsPenjualan(data) {
-            const barContainer = document.getElementById('chartBars');
-            const pieContainer = document.getElementById('pieContainer');
-            const qtyMap = {};
-            data.forEach(trx => { (trx.items || []).forEach(it => { qtyMap[it.barang] = (qtyMap[it.barang] || 0) + (Number(it.qty) || 0); }); });
-
-            const entries = Object.entries(qtyMap).sort((a, b) => b[1] - a[1]);
-            if (entries.length === 0) {
-                barContainer.innerHTML = '<div class="chart-empty">Belum ada transaksi</div>';
-                pieContainer.innerHTML = '<div class="chart-empty">Belum ada transaksi</div>';
+        function renderSalesCharts(sortedItems) {
+            const barsEl = document.getElementById('chartBars');
+            const pieEl = document.getElementById('pieContainer');
+            if (!sortedItems.length) {
+                barsEl.innerHTML = '<div class="chart-empty">Belum ada transaksi</div>';
+                pieEl.innerHTML = '<div class="chart-empty">Belum ada transaksi</div>';
                 return;
             }
-
-            const top5 = entries.slice(0, 5);
-            const maxVal = Math.max(...top5.map(e => e[1]), 1);
-            barContainer.innerHTML = top5.map(([nama, qty]) => {
-                const h = Math.max(12, Math.round((qty / maxVal) * 90));
-                return `<div class="chart-item"><div class="chart-bar" style="height:${h}px; background:${getBarangColor(nama)};"><span>${qty}</span></div><div class="chart-label" title="${escapeHtml(nama)}">${escapeHtml(nama)}</div></div>`;
+            const top5 = sortedItems.slice(0, 5);
+            const maxVal = Math.max(...top5.map(i => i[1]), 1);
+            barsEl.innerHTML = top5.map(([nama, qty]) => {
+                const pct = Math.max(12, Math.round((qty / maxVal) * 100));
+                return `<div class="chart-item"><div class="chart-bar" style="height:${pct}%; background:${getBarangColor(nama)};"><span>${qty}</span></div><div class="chart-label" title="${escapeHtml(nama)}">${escapeHtml(nama)}</div></div>`;
             }).join('');
 
-            const totalAll = entries.reduce((s, e) => s + e[1], 0);
-            let currentDeg = 0;
-            const stops = entries.slice(0, 6).map(([nama, qty]) => {
-                const deg = (qty / totalAll) * 360;
-                const segment = `${getBarangColor(nama)} ${currentDeg}deg ${currentDeg + deg}deg`;
-                currentDeg += deg;
-                return segment;
+            const total = top5.reduce((s, i) => s + i[1], 0);
+            let degStart = 0; const stops = []; const legends = [];
+            top5.forEach(([nama, qty]) => {
+                const degEnd = degStart + (qty / total) * 360;
+                const col = getBarangColor(nama);
+                stops.push(`${col} ${degStart}deg ${degEnd}deg`);
+                legends.push(`<div class="pie-legend-item"><span class="pie-legend-color" style="background:${col};"></span><span>${escapeHtml(nama)}: ${qty} (${Math.round((qty / total) * 100)}%)</span></div>`);
+                degStart = degEnd;
             });
-            if (currentDeg < 360) stops.push(`rgba(148,163,184,0.3) ${currentDeg}deg 360deg`);
-
-            const legendHtml = entries.slice(0, 6).map(([nama, qty]) =>
-                `<div class="pie-legend-item"><span class="pie-legend-color" style="background:${getBarangColor(nama)};"></span><span>${escapeHtml(nama)} (${qty})</span></div>`
-            ).join('');
-            pieContainer.innerHTML = `<div class="pie-donut" style="background: conic-gradient(${stops.join(', ')});"></div><div class="pie-legend">${legendHtml}</div>`;
+            pieEl.innerHTML = `<div class="pie-donut" style="background:conic-gradient(${stops.join(', ')});"></div><div class="pie-legend">${legends.join('')}</div>`;
         }
 
         function renderRekapBulanan() {
             const grid = document.getElementById('rekapBulananGrid');
-            if (salesLog.length === 0) { grid.innerHTML = '<div class="chart-empty">Belum ada rekap penjualan bulanan</div>'; return; }
-
             const map = {};
-            salesLog.forEach(trx => {
-                const d = new Date(trx.tanggal);
-                const y = d.getFullYear(), m = d.getMonth() + 1;
-                const key = `${y}-${String(m).padStart(2, '0')}`;
-                if (!map[key]) map[key] = { year: y, month: m, nota: 0, qty: 0, omset: 0 };
-                map[key].nota += 1; map[key].omset += trx.grandTotal;
-                map[key].qty += (trx.items || []).reduce((s, i) => s + i.qty, 0);
+            salesLog.forEach(s => {
+                if (!s.tanggal) return;
+                const key = s.tanggal.slice(0, 7);
+                if (!map[key]) map[key] = { omset: 0, count: 0 };
+                map[key].omset += (Number(s.grandTotal) || 0);
+                map[key].count += 1;
             });
-
-            const sortedKeys = Object.keys(map).sort((a, b) => b.localeCompare(a));
+            const keys = Object.keys(map).sort((a, b) => b.localeCompare(a));
+            if (!keys.length) {
+                grid.innerHTML = '<div class="chart-empty" style="grid-column:1/-1;">Belum ada data penjualan bulanan</div>';
+                return;
+            }
             const curBln = document.getElementById('filterBulan').value;
             const curThn = document.getElementById('filterTahun').value;
-
-            grid.innerHTML = sortedKeys.map(k => {
-                const item = map[k];
-                const isActive = curBln === String(item.month).padStart(2, '0') && curThn === String(item.year);
+            grid.innerHTML = keys.map(ym => {
+                const [y, m] = ym.split('-');
+                const active = curThn === y && curBln === m ? 'active' : '';
                 return `
-                    <div class="laporan-item ${isActive ? 'active' : ''}" onclick="filterByBulanCard(${item.month}, ${item.year})">
-                        <div class="bulan">${NAMA_BULAN[item.month - 1]} ${item.year}</div>
-                        <div class="total">${rupiah(item.omset)}</div>
-                        <div class="count">${item.nota} Nota • ${item.qty} Item</div>
-                        <div class="btn-cetak-bulan">
-                            <button class="btn-cetak-pdf-bulan" onclick="event.stopPropagation(); cetakBulanPDF(${item.month}, ${item.year})">📄 PDF</button>
-                            <button class="btn-cetak-excel-bulan" onclick="event.stopPropagation(); cetakBulanExcel(${item.month}, ${item.year})">📊 Excel</button>
+                    <div class="laporan-item ${active}" onclick="pilihPeriodeBulan('${y}', '${m}')">
+                        <div class="bulan">📅 ${NAMA_BULAN[parseInt(m) - 1]} ${y}</div>
+                        <div class="total">${rupiah(map[ym].omset)}</div>
+                        <div class="count">${map[ym].count} nota transaksi</div>
+                        <div class="btn-cetak-bulan" onclick="event.stopPropagation()">
+                            <button class="btn-cetak-pdf-bulan" onclick="eksporPenjualanPDF('${y}', '${m}')">📄 PDF</button>
+                            <button class="btn-cetak-excel-bulan" onclick="eksporPenjualanExcel('${y}', '${m}')">📊 Excel</button>
                         </div>
                     </div>
                 `;
             }).join('');
         }
 
-        function cetakBulanPDF(month, year) {
-            const data = salesLog.filter(trx => { const d = new Date(trx.tanggal); return (d.getMonth() + 1) === month && d.getFullYear() === year; });
-            if (!data.length) { showToast('⚠️ Tidak ada data di bulan tersebut!', 'warning'); return; }
-            generasiPDFPenjualan(data, `REKAP PENJUALAN ${NAMA_BULAN[month - 1].toUpperCase()} ${year}`, `Laporan_Penjualan_${NAMA_BULAN[month - 1]}_${year}.pdf`);
-        }
-        function cetakBulanExcel(month, year) {
-            const data = salesLog.filter(trx => { const d = new Date(trx.tanggal); return (d.getMonth() + 1) === month && d.getFullYear() === year; });
-            if (!data.length) { showToast('⚠️ Tidak ada data di bulan tersebut!', 'warning'); return; }
-            generasiExcelPenjualan(data, `Laporan_Penjualan_${NAMA_BULAN[month - 1]}_${year}.xlsx`);
-        }
-        function eksporPenjualanPDF() {
-            const data = getFilteredSales();
-            if (!data.length) { showToast('⚠️ Tidak ada data penjualan untuk dicetak!', 'warning'); return; }
-            generasiPDFPenjualan(data, 'LAPORAN DETAIL PENJUALAN', 'Laporan_Penjualan_YUDA.pdf');
-        }
-        function eksporPenjualanExcel() {
-            const data = getFilteredSales();
-            if (!data.length) { showToast('⚠️ Tidak ada data penjualan!', 'warning'); return; }
-            generasiExcelPenjualan(data, 'Detail_Penjualan_YUDA.xlsx');
-        }
+        function pilihPeriodeBulan(tahun, bulan) { document.getElementById('filterTahun').value = tahun; document.getElementById('filterBulan').value = bulan; renderPenjualan(); }
+        function resetFilterPenjualan() { document.getElementById('filterBulan').value = 'all'; document.getElementById('filterTahun').value = 'all'; document.getElementById('cariPenjualan').value = ''; renderPenjualan(); }
+        function lihatNotaById(id) { const trx = salesLog.find(s => s.id === id); if (trx) bukaNotaModal(trx); }
+        function kirimGambarNotaById(id) { const trx = salesLog.find(s => s.id === id); if (trx) kirimGambarNotaKeWA(trx); }
 
-        function generasiPDFPenjualan(data, judul, filename) {
-            if (!window.jspdf || !window.jspdf.jsPDF) { showToast('⚠️ Library PDF tidak tersedia saat offline', 'warning'); return; }
-            const { jsPDF } = window.jspdf;
-            const doc = new jsPDF();
-            const shopName = safeGetItem('shopName') || 'YUDA e-POS';
-            doc.setFontSize(13); doc.text(`${judul} - ${shopName.toUpperCase()}`, 14, 16);
-
-            let totalOmset = 0, totalQty = 0;
-            const bodyRows = data.map((trx, idx) => {
-                const q = (trx.items || []).reduce((s, i) => s + i.qty, 0);
-                totalQty += q; totalOmset += trx.grandTotal;
-                const rincian = (trx.items || []).map(i => `${i.barang} (${i.base}${i.kodeWarna ? ` - Warna: ${i.kodeWarna}` : ''}) x${i.qty}`).join(', ');
-                return [idx + 1, trx.noNota, `${trx.tanggal} ${trx.waktu || ''}`, trx.kasir || 'Kasir', trx.pelanggan, rincian, q, rupiah(trx.grandTotal)];
+        function hapusTransaksiById(id) {
+            const idx = salesLog.findIndex(s => s.id === id);
+            if (idx === -1) return;
+            const trx = salesLog[idx];
+            (trx.items || []).forEach(it => {
+                if (it.tipe === 'noncat') {
+                    const nonObj = masterNonCat.find(i => i.id === it.stokId);
+                    if (nonObj) nonObj.stok += (Number(it.qty) || 0);
+                } else {
+                    const stokObj = findStokItem(it.barang, it.base, it.packaging);
+                    if (stokObj) stokObj.stok += (Number(it.qty) || 0);
+                }
             });
-
-            doc.setFontSize(9.5);
-            doc.text(`Total Nota: ${data.length} | Total Item: ${totalQty} | Total Omset: ${rupiah(totalOmset)}`, 14, 23);
-            doc.autoTable({ head: [['No', 'No. Nota', 'Waktu', 'Kasir', 'Pelanggan', 'Rincian Item', 'Qty', 'Total']], body: bodyRows, startY: 28, styles: { fontSize: 8 } });
-            doc.save(filename);
-            showToast('✅ Laporan PDF berhasil diunduh!', 'success');
+            saveMasterStok(); saveMasterNonCat();
+            salesLog.splice(idx, 1); saveSalesLog();
+            syncToGoogleSheets('HAPUS_TRANSAKSI', trx);
+            renderPenjualan(); renderTabelStok(); renderTabelNonCat(); renderPosCatalog(); updatePosVariantInfo();
+            showToast('🗑️ Transaksi dihapus & stok dikembalikan', 'warning');
         }
 
-        function generasiExcelPenjualan(data, filename) {
+        function hapusSemuaPenjualan() {
+            if (!salesLog.length) return;
+            if (!confirm('Hapus semua riwayat transaksi penjualan? (Stok tidak otomatis dikembalikan pada hapus massal)')) return;
+            salesLog = []; saveSalesLog(); renderPenjualan();
+            showToast('🗑️ Semua riwayat penjualan dikosongkan', 'warning');
+        }
+
+        function eksporPenjualanExcel(tahun = null, bulan = null) {
             if (typeof XLSX === 'undefined') { showToast('⚠️ Library Excel tidak tersedia saat offline', 'warning'); return; }
-            const rows = [];
-            data.forEach(trx => {
-                (trx.items || []).forEach(it => {
-                    rows.push({
-                        'No. Nota': trx.noNota, 'Tanggal': trx.tanggal, 'Waktu': trx.waktu || '', 'Kasir': trx.kasir || 'Kasir',
-                        'Pelanggan': trx.pelanggan, 'No. WA': trx.wa || '', 'Metode': trx.metode || 'Tunai',
-                        'Produk': it.barang, 'Base': it.base, 'Packaging': it.packaging,
-                        'Kode Warna': it.tipe === 'noncat' ? 'NON-CAT' : (it.kodeWarna || '-'),
-                        'Qty': it.qty, 'Harga Satuan': it.harga, 'Subtotal': it.subtotal, 'Grand Total Nota': trx.grandTotal
-                    });
-                });
-            });
+            const data = (tahun && bulan) ? salesLog.filter(s => s.tanggal && s.tanggal.startsWith(`${tahun}-${bulan}`)) : getFilteredSales();
+            if (!data.length) { showToast('⚠️ Tidak ada data penjualan untuk diekspor', 'warning'); return; }
+
+            const rows = data.map((trx, i) => ({
+                'No': i + 1, 'No Nota': trx.noNota, 'Tanggal': trx.tanggal, 'Waktu': trx.waktu || '',
+                'Kasir': trx.kasir || '', 'Pelanggan': trx.pelanggan, 'WhatsApp': trx.wa || '-',
+                'Metode': trx.metode,
+                'Rincian Produk': (trx.items || []).map(it => `${it.barang} (${it.base}/${it.packaging}${it.kodeWarna ? ' • Warna: ' + it.kodeWarna : ''}) x${it.qty}`).join('; '),
+                'Total Qty': (trx.items || []).reduce((s, it) => s + it.qty, 0),
+                'Diskon': trx.diskon || 0, 'Grand Total': trx.grandTotal
+            }));
+            const ws = XLSX.utils.json_to_sheet(rows);
             const wb = XLSX.utils.book_new();
-            XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(rows), 'DETAIL_ITEM_TERJUAL');
-            XLSX.writeFile(wb, filename);
-            showToast('✅ Laporan Excel berhasil diunduh!', 'success');
+            XLSX.utils.book_append_sheet(wb, ws, 'Penjualan');
+            XLSX.writeFile(wb, `Laporan_Penjualan_YUDA_${tahun && bulan ? tahun + '-' + bulan : new Date().toISOString().slice(0, 10)}.xlsx`);
+            showToast('✅ Laporan penjualan diekspor ke Excel!', 'success');
         }
 
-        // ============================================================
-        // ===== PENGATURAN IDENTITAS TOKO & GOOGLE SHEETS =====
-        // ============================================================
+        function eksporPenjualanPDF(tahun = null, bulan = null) {
+            if (!window.jspdf || !window.jspdf.jsPDF) { showToast('⚠️ Library PDF tidak tersedia saat offline', 'warning'); return; }
+            const data = (tahun && bulan) ? salesLog.filter(s => s.tanggal && s.tanggal.startsWith(`${tahun}-${bulan}`)) : getFilteredSales();
+            if (!data.length) { showToast('⚠️ Tidak ada data penjualan untuk dicetak', 'warning'); return; }
+
+            const { jsPDF } = window.jspdf;
+            const doc = new jsPDF({ orientation: 'landscape' });
+            const shopName = safeGetItem('shopName') || 'YUDA e-POS';
+            doc.setFontSize(14);
+            doc.text(`LAPORAN PENJUALAN - ${shopName.toUpperCase()}`, 14, 15);
+            doc.setFontSize(9);
+            doc.text(`Periode: ${tahun && bulan ? NAMA_BULAN[parseInt(bulan) - 1] + ' ' + tahun : 'Sesuai Filter'} | Total Nota: ${data.length}`, 14, 21);
+
+            const body = data.map((trx, i) => [
+                i + 1, trx.noNota, `${trx.tanggal} ${trx.waktu || ''}`, trx.kasir || '-', trx.pelanggan,
+                (trx.items || []).map(it => `${it.barang} (${it.base}${it.kodeWarna ? ' • ' + it.kodeWarna : ''}) x${it.qty}`).join(', '),
+                trx.metode, rupiah(trx.grandTotal)
+            ]);
+            const grandSum = data.reduce((s, t) => s + (Number(t.grandTotal) || 0), 0);
+            body.push(['', '', '', '', '', '', 'TOTAL OMSET', rupiah(grandSum)]);
+
+            doc.autoTable({
+                head: [['No', 'No. Nota', 'Waktu', 'Kasir', 'Pelanggan', 'Rincian Item', 'Metode', 'Grand Total']],
+                body, startY: 26, styles: { fontSize: 8 }, headStyles: { fillColor: [2, 132, 199] }
+            });
+            doc.save(`Laporan_Penjualan_${shopName.replace(/\s+/g, '_')}.pdf`);
+            showToast('✅ Laporan penjualan PDF diunduh!', 'success');
+        }
+
+        // ===== PENGATURAN TOKO & GOOGLE SHEETS (OWNER) =====
+        let shopLogoImg = null;
+        function loadShopLogoImg(src) { if (!src) { shopLogoImg = null; return; } const im = new Image(); im.src = src; shopLogoImg = im; }
+        function shopContactLines() {
+            const a = (safeGetItem('shopAlamat') || '').trim(), t = (safeGetItem('shopTelp') || '').trim();
+            return [...(a ? [a] : []), ...(t ? ['Telp/WA: ' + t] : [])];
+        }
+
         function openCustomModal() {
-            if (!currentUser || currentUser.role !== 'owner') { showToast('⛔ Hanya Owner yang dapat mengakses pengaturan!', 'error'); return; }
+            if (!currentUser || currentUser.role !== 'owner') { showToast('⛔ Pengaturan hanya dapat diakses oleh Owner!', 'error'); return; }
             document.getElementById('customShopName').value = safeGetItem('shopName') || 'YUDA e-POS';
             document.getElementById('customSubtitle').value = safeGetItem('shopSubtitle') || 'Smart Cashier • Stok Cat • Colourant';
-            document.getElementById('customAlamat').value = safeGetItem('shopAddress') || '';
-            document.getElementById('customTelp').value = safeGetItem('shopPhone') || '';
+            document.getElementById('customAlamat').value = safeGetItem('shopAlamat') || '';
+            document.getElementById('customTelp').value = safeGetItem('shopTelp') || '';
             document.getElementById('customFont').value = safeGetItem('shopFont') || "'Plus Jakarta Sans', sans-serif";
             document.getElementById('customGsheetUrl').value = safeGetItem(STORAGE_KEYS.GSHEET_URL) || DEFAULT_GSHEET_URL;
             document.getElementById('modalCustom').classList.add('show');
         }
-        function closeCustomModal() { document.getElementById('modalCustom').classList.remove('show'); }
+        function closeCustomModal() { document.getElementById('modalCustom').classList.remove('show'); tempLogoBase64 = null; }
+
         function previewLogo(e) {
-            const file = e.target.files[0]; if (!file) return;
+            const file = e.target.files[0];
+            if (!file) return;
             const reader = new FileReader();
             reader.onload = ev => { tempLogoBase64 = ev.target.result; };
             reader.readAsDataURL(file);
         }
+
         function saveCustom() {
             const name = document.getElementById('customShopName').value.trim() || 'YUDA e-POS';
-            const sub = document.getElementById('customSubtitle').value.trim() || 'Smart Cashier • Stok Cat • Colourant';
+            const subtitle = document.getElementById('customSubtitle').value.trim() || 'Smart Cashier • Stok Cat • Colourant';
             const font = document.getElementById('customFont').value;
-            const gsheetUrl = document.getElementById('customGsheetUrl').value.trim() || DEFAULT_GSHEET_URL;
+            const gsheetUrl = document.getElementById('customGsheetUrl').value.trim();
 
-            safeSetItem('shopName', name); safeSetItem('shopSubtitle', sub); safeSetItem('shopFont', font);
-            safeSetItem('shopAddress', document.getElementById('customAlamat').value.trim()); safeSetItem('shopPhone', document.getElementById('customTelp').value.trim());
-            safeSetItem(STORAGE_KEYS.GSHEET_URL, gsheetUrl);
+            safeSetItem('shopName', name);
+            safeSetItem('shopSubtitle', subtitle);
+            safeSetItem('shopAlamat', document.getElementById('customAlamat').value.trim());
+            safeSetItem('shopTelp', document.getElementById('customTelp').value.trim());
+            safeSetItem('shopFont', font);
+            if (gsheetUrl) safeSetItem(STORAGE_KEYS.GSHEET_URL, gsheetUrl);
+            else safeRemoveItem(STORAGE_KEYS.GSHEET_URL);
             if (tempLogoBase64) safeSetItem('shopLogo', tempLogoBase64);
 
-            applyCustomUI(); refreshCloudBadge(); closeCustomModal();
-            showToast('✅ Pengaturan toko & Google Sheets disimpan!', 'success');
+            applyCustomSettings();
+            closeCustomModal();
+            refreshCloudBadge();
             if (gsheetUrl) pullFromGoogleSheets(true);
+            showToast('✅ Pengaturan toko & Google Sheets disimpan!', 'success');
         }
-        let shopLogoImg = null;
-        function preloadShopLogo() { const l = safeGetItem('shopLogo'); if (l) { shopLogoImg = new Image(); shopLogoImg.src = l; } else { shopLogoImg = null; } }
-        function shopContactLines() {
-            const a = safeGetItem('shopAddress') || '', t = safeGetItem('shopPhone') || '';
-            const out = []; if (a) out.push(a); if (t) out.push('Telp/WA: ' + t); return out;
-        }
-        function applyCustomUI() { preloadShopLogo();
-            const name = safeGetItem('shopName');
-            const sub = safeGetItem('shopSubtitle');
-            const font = safeGetItem('shopFont');
+
+        function applyCustomSettings() {
+            const name = safeGetItem('shopName') || 'YUDA e-POS';
+            const subtitle = safeGetItem('shopSubtitle') || 'Smart Cashier • Stok Cat • Colourant';
+            const font = safeGetItem('shopFont') || "'Plus Jakarta Sans', sans-serif";
             const logo = safeGetItem('shopLogo');
-            if (name) { document.getElementById('headerTitle').textContent = name; document.getElementById('splashTitle').textContent = name; document.getElementById('loginShopTitle').textContent = name; }
-            if (sub) { document.getElementById('headerSubtitle').textContent = sub; document.getElementById('splashSubtitle').textContent = sub; }
-            if (font) { document.getElementById('headerTitle').style.fontFamily = font; document.getElementById('splashTitle').style.fontFamily = font; document.getElementById('loginShopTitle').style.fontFamily = font; }
+            loadShopLogoImg(logo);
+
+            document.getElementById('headerTitle').textContent = name;
+            document.getElementById('headerTitle').style.fontFamily = font;
+            document.getElementById('headerSubtitle').textContent = subtitle;
+            document.getElementById('splashTitle').textContent = name;
+            document.getElementById('loginShopTitle').textContent = name;
+
             if (logo) {
                 document.getElementById('headerLogo').innerHTML = `<img src="${logo}" alt="Logo">`;
                 document.getElementById('splashLogo').innerHTML = `<img src="${logo}" alt="Logo">`;
@@ -4412,33 +4810,34 @@
             }
         }
 
-        // ===== BOOTSTRAP APLIKASI =====
-        function bootApp() {
-            try {
-                setMode(safeGetItem(STORAGE_KEYS.THEME) || 'light');
-                applyCustomUI(); refreshCloudBadge(); initAllData(); updateGlobalKpis();
+        // ===== BOOTSTRAP SAAT HALAMAN DIMUAT =====
+        window.addEventListener('DOMContentLoaded', () => {
+            setMode(safeGetItem(STORAGE_KEYS.THEME) || 'light');
+            applyCustomSettings();
+            initAllData();
 
-                const savedKasir = safeGetItem(STORAGE_KEYS.LAST_CASHIER);
-                if (savedKasir) document.getElementById('posKasir').value = savedKasir;
-                populatePosProductDropdown(); renderPosCatalog(); updatePosVariantInfo();
+            populatePosProductDropdown();
+            populatePosNonCatDropdown();
+            renderPosCatalog();
+            updatePosVariantInfo();
+            renderKeranjang();
 
-                populateStokProductDropdown(); renderTabelStok();
-                populatePosNonCatDropdown(); renderTabelNonCat();
+            populateStokProductDropdown();
+            renderTabelStok();
+            renderTabelNonCat();
 
-                populateColourantDropdown(); renderTabelRekapTinta(); renderTabelMutasiTinta();
+            populateColourantDropdown();
+            renderTabelRekapTinta();
+            renderTabelMutasiTinta();
 
-                isiFilterTahun(); renderPenjualan();
-                checkSavedAuth();
-                pullFromGoogleSheets(false);
-            } catch (err) {
-                console.error('Init error:', err);
-            } finally {
-                hideSplashScreen();
-            }
-        }
+            isiFilterTahun();
+            renderPenjualan();
+            updateGlobalKpis();
 
-        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bootApp);
-        else bootApp();
+            checkSavedAuth();
+            refreshCloudBadge();
+            if ((safeGetItem(STORAGE_KEYS.GSHEET_URL) || DEFAULT_GSHEET_URL).trim()) pullFromGoogleSheets(false);
+        });
     </script>
 </body>
 </html>
